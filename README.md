@@ -3,6 +3,7 @@
 <p>
   <a href="https://pudar.me/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-pudar.me-c5f467?style=for-the-badge&labelColor=17191c"></a>
   <a href="https://www.linkedin.com/in/dusanpudar/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-dusanpudar-c5f467?style=for-the-badge&logo=linkedin&logoColor=c5f467&labelColor=17191c"></a>
+  <a href="https://x.com/dusanpudar"><img alt="X" src="https://img.shields.io/badge/x-dusanpudar-c5f467?style=for-the-badge&logo=x&logoColor=c5f467&labelColor=17191c"></a>
   <a href="https://dev.to/dusanpudar"><img alt="DEV" src="https://img.shields.io/badge/dev.to-dusanpudar-c5f467?style=for-the-badge&logo=devdotto&logoColor=c5f467&labelColor=17191c"></a>
   <a href="mailto:contact@pudar.me"><img alt="Email" src="https://img.shields.io/badge/email-contact@pudar.me-c5f467?style=for-the-badge&logo=maildotru&logoColor=c5f467&labelColor=17191c"></a>
 </p>
