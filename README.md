@@ -41,8 +41,8 @@ const dusan = {
 + 2019 – 2021  Freelance Graphic & Web Designer · Godzilla Design
 
 # education
-+ 2024 – 2026  MASc, Computer Engineering · School of Electrical and Computer Engineering of Applied Studies, Belgrade
-+ 2021 – 2024  BASc, Computer Engineering · same school
++ 2024 – 2026  MASc, Computer Engineering
++ 2021 – 2024  BASc, Computer Engineering
 ```
 
 <sub>Most of my work is client code, so it lives in private repositories. <a href="https://pudar.me/">pudar.me</a> shows the projects and how I built them.</sub>
