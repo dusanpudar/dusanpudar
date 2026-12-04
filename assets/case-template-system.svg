@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="226" viewBox="0 0 480 226" role="img" aria-label="15 min instead of a full working day. One header and footer for 300+ live landing pages">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c5f467" stop-opacity="0.09"/><stop offset="0.6" stop-color="#c5f467" stop-opacity="0"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="479" height="225" rx="18" fill="#1b1e21" stroke="rgba(197,244,103,0.28)"/>
+<rect x="0.5" y="0.5" width="479" height="225" rx="18" fill="url(#g)"/>
+<text x="28" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.5" fill="#c5f467">TEMPLATE SYSTEM</text>
+<text x="452" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="rgba(243,244,242,0.5)">case study ↗</text>
+<text x="26" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.5" fill="#c5f467">15 min</text>
+<text x="28" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="rgba(243,244,242,0.72)">instead of a full working day</text>
+<text x="28" y="170" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#f3f4f2">One header and footer for</text><text x="28" y="195" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#f3f4f2">300+ live landing pages</text>
+</svg>
