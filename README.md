@@ -16,8 +16,8 @@
 <details>
 <summary><picture><img src="assets/section-github.svg?v=55e85ccc" width="96%" align="top" alt="Live from GitHub"></picture></summary>
 <br>
-<img src="assets/signal.svg?v=bb5468d1" width="100%" alt="Profile signal, live from GitHub: contributions and commits in the last year, merged pull requests and open source projects.">
-<img src="assets/activity.svg?v=e4988a2a" width="100%" alt="Contribution activity over the last year.">
+<img src="assets/signal.svg?v=b86ba49d" width="100%" alt="Profile signal, live from GitHub: contributions and commits in the last year, merged pull requests and open source projects.">
+<img src="assets/activity.svg?v=1b750dc2" width="100%" alt="Contribution activity over the last year.">
 </details>
 
 <details>
