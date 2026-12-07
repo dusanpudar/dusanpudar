@@ -2,17 +2,16 @@
   "login": "dusanpudar",
   "hero": {
     "name": "Dušan Pudar",
-    "role": "Web / Frontend Developer · Belgrade, Serbia",
+    "headline": "Web / Frontend Developer | PHP • JavaScript • WordPress",
+    "about": "I build multilingual, production-ready iGaming websites and promotional platforms in PHP, JavaScript and WordPress. Master Engineer of Electrical and Computer Engineering, based in Belgrade, Serbia.",
     "chips": [
       "PHP",
       "JavaScript",
-      "TypeScript",
       "WordPress",
-      "Next.js"
+      "CMS",
+      "CI/CD"
     ],
-    "stat": "300+",
-    "statLabel": "LIVE PAGES SHIPPED",
-    "statNote": "campaigns in 16 and 17 languages",
+    "portrait": "portrait.webp",
     "status": "open to new roles"
   },
   "links": [
@@ -35,21 +34,13 @@
       "url": "https://x.com/dusanpudar"
     },
     {
-      "file": "link-dev",
-      "label": "DEV.TO",
-      "value": "@dusanpudar",
-      "url": "https://dev.to/dusanpudar"
-    },
-    {
       "file": "link-email",
       "label": "EMAIL",
-      "value": "contact@pudar.me",
-      "url": "mailto:contact@pudar.me"
+      "value": "dusan@pudar.me",
+      "url": "mailto:dusan@pudar.me"
     }
   ],
   "impact": {
-    "title": "Impact in numbers",
-    "note": "FROM PRODUCTION WORK",
     "items": [
       {
         "value": "300+",
@@ -78,8 +69,6 @@
     ]
   },
   "experience": {
-    "title": "Experience",
-    "note": "SINCE 2019",
     "items": [
       {
         "from": "2025-03",
@@ -194,55 +183,63 @@
   ],
   "projects": [
     {
+      "file": "project-celtic",
+      "image": "project-celtic.jpg",
+      "tag": "DAFABET · WEEKLY CAMPAIGN",
+      "host": "dafaleague.com",
+      "url": "https://www.dafaleague.com/2026/celtic-predict-and-win/en/",
+      "title": "Celtic FC Prediction Challenge",
+      "text": "Weekly match-prediction campaign run all season in 17 languages, refactored to half the code per release (9,165 → 4,086 lines) with a shared PHP template system and CI/CD.",
+      "chips": [
+        "PHP",
+        "JavaScript",
+        "jQuery",
+        "GitLab CI/CD"
+      ]
+    },
+    {
+      "file": "project-worldcup",
+      "image": "project-worldcup.jpg",
+      "tag": "DAFABET · WORLD CUP GAME",
+      "host": "dafaleague.com",
+      "url": "https://www.dafaleague.com/dafamillion-cup-2026/en/",
+      "title": "DafaMillion Cup 2026",
+      "text": "Multi-language World Cup prediction game with a drag-and-drop bracket from the Group Stage to the Final and a live countdown timer, rebuilt with 70% less code.",
+      "chips": [
+        "PHP",
+        "JavaScript",
+        "jQuery",
+        "CMS"
+      ]
+    },
+    {
+      "file": "project-seo",
+      "image": "project-seo.jpg",
+      "tag": "DAFABET · CONTENT OPS",
+      "host": "internal work",
+      "url": "",
+      "title": "SEO & WordPress Operations",
+      "text": "Go-to WordPress and SEO developer across several high-traffic sites: custom ACF fields, internal-linking and redirect fixes, reusable FAQ and Read-More patterns, weekly plugin upkeep.",
+      "chips": [
+        "WordPress",
+        "ACF",
+        "PHP",
+        "GitLab"
+      ]
+    },
+    {
       "file": "project-novcanik",
-      "tag": "PERSONAL PRODUCT",
-      "host": "private PWA",
+      "image": "project-novcanik.jpg",
+      "tag": "PERSONAL PRODUCT · PWA",
+      "host": "private app",
+      "url": "",
       "title": "Pudar Novčanik",
-      "text": "Household finance and documents app I use every day: expenses from fiscal receipt QR codes, cash, loyalty cards and documents. Works offline, with two-factor login and row-level security.",
+      "text": "Household finance and documents app I use every day: expenses from fiscal receipt QR codes, Apple Pay and Gmail, documents, cash and loyalty cards. Works offline, with 2FA and row-level security.",
       "chips": [
         "Next.js",
         "TypeScript",
         "Supabase",
         "PWA"
-      ]
-    },
-    {
-      "file": "project-epozivnica",
-      "tag": "LIVE BUSINESS",
-      "host": "epozivnica.org",
-      "url": "https://epozivnica.org/",
-      "title": "epozivnica.org",
-      "text": "Personalized digital invitations for weddings, christenings and birthdays, ready in 24 to 48 hours. Orders go through a Google Apps Script backend.",
-      "chips": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Apps Script"
-      ]
-    },
-    {
-      "file": "project-gempages",
-      "tag": "SHOPIFY",
-      "host": "GemPages",
-      "title": "Product landing page",
-      "text": "Conversion-focused Shopify page: comparison table, FAQ, lazy-loaded video. Hero banners cut from ~7 MB to ~100 KB; PageSpeed 98, SEO and Accessibility 100.",
-      "chips": [
-        "Shopify",
-        "GemPages",
-        "SEO"
-      ]
-    },
-    {
-      "file": "project-kliker",
-      "tag": "MULTI-MARKET",
-      "host": "klikercenter.si",
-      "url": "https://klikercenter.si/",
-      "title": "Kliker IT Centar",
-      "text": "WordPress sites for a kids’ robotics-education franchise across regional markets, with Make automations for course registrations and a diploma dashboard.",
-      "chips": [
-        "WordPress",
-        "Elementor",
-        "Make"
       ]
     }
   ],
@@ -339,8 +336,6 @@
     }
   ],
   "education": {
-    "title": "Education",
-    "note": "COMPUTER ENGINEERING",
     "items": [
       {
         "from": "2024-10",
@@ -378,7 +373,41 @@
   "cta": {
     "title": "Let's build something fast.",
     "text": "Open to remote, hybrid or on-site roles · Belgrade, Serbia",
-    "email": "contact@pudar.me",
+    "email": "dusan@pudar.me",
     "site": "pudar.me"
+  },
+  "sections": {
+    "impact": {
+      "title": "Impact in numbers",
+      "note": "FROM PRODUCTION WORK"
+    },
+    "github": {
+      "title": "Live from GitHub",
+      "note": "UPDATED DAILY"
+    },
+    "experience": {
+      "title": "Experience",
+      "note": "SINCE 2019"
+    },
+    "cases": {
+      "title": "Case studies",
+      "note": "HOW I BUILT THEM"
+    },
+    "projects": {
+      "title": "Key projects",
+      "note": "SAME AS PUDAR.ME"
+    },
+    "opensource": {
+      "title": "Open source",
+      "note": "SERBIAN TRANSLATOR · FILAMENT"
+    },
+    "stack": {
+      "title": "Stack",
+      "note": "SAME LIST AS PUDAR.ME"
+    },
+    "education": {
+      "title": "Education",
+      "note": "COMPUTER ENGINEERING"
+    }
   }
 }

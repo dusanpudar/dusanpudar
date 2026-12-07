@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="176" viewBox="0 0 1000 176" role="img" aria-label="Let's build something fast. Open to remote, hybrid or on-site roles · Belgrade, Serbia. Email contact@pudar.me, website pudar.me.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="176" viewBox="0 0 1000 176" role="img" aria-label="Let's build something fast. Open to remote, hybrid or on-site roles · Belgrade, Serbia. Email dusan@pudar.me, website pudar.me.">
 <style>
 .glow{animation:drift 14s ease-in-out infinite alternate}
 .sweep{animation:sweep 8s ease-in-out infinite}
@@ -20,7 +20,7 @@
 <rect class="glow" x="-200" y="-88" width="1400" height="352" fill="url(#cta-glow)"/>
 <rect class="sweep" width="1000" height="176" fill="url(#cta-sweep)" transform="skewX(-20)"/>
 <g class="in"><text x="32" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#f3f4f2">Let's build something fast.</text><text x="33" y="100" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="rgba(243,244,242,0.66)">Open to remote, hybrid or on-site roles · Belgrade, Serbia</text></g>
-<g class="in" style="animation-delay:.15s"><text x="33" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#c5f467">contact@pudar.me</tspan><tspan fill="rgba(243,244,242,0.42)">  ·  </tspan><tspan fill="#f3f4f2">pudar.me</tspan></text></g>
+<g class="in" style="animation-delay:.15s"><text x="33" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#c5f467">dusan@pudar.me</tspan><tspan fill="rgba(243,244,242,0.42)">  ·  </tspan><tspan fill="#f3f4f2">pudar.me</tspan></text></g>
 <g class="in" style="animation-delay:.3s"><rect x="801.6" y="48" width="166.39999999999998" height="28" rx="14" fill="rgba(197,244,103,0.1)" stroke="rgba(197,244,103,0.35)"/><circle class="pulse" cx="819.6" cy="62" r="4" fill="#c5f467"/><text x="954" y="66" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c5f467">open to new roles</text>
 <text x="968" y="140" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="rgba(243,244,242,0.42)">write to me ↗</text></g>
 </g>
