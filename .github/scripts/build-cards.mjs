@@ -91,7 +91,6 @@ async function loadGitHub(login) {
   const pr = `nodes{...on PullRequest{title url state createdAt mergedAt additions repository{nameWithOwner stargazerCount}}}`;
   const d = await gql(`query($login:String!,$merged:String!,$open:String!){
     user(login:$login){
-      avatarUrl(size:128)
       pullRequests(states:MERGED){totalCount}
       contributionsCollection{totalCommitContributions contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}
     }
@@ -100,42 +99,36 @@ async function loadGitHub(login) {
   }`, { login, merged: `author:${login} is:pr is:merged -user:${login} sort:created-desc`, open: `author:${login} is:pr is:open -user:${login} sort:created-desc` });
   const u = d.user;
   const prs = [...d.open.nodes, ...d.merged.nodes].filter((p) => p.repository);
-  const avatar = await fetch(u.avatarUrl).then(async (r) => `data:${r.headers.get("content-type") || "image/png"};base64,${Buffer.from(await r.arrayBuffer()).toString("base64")}`);
-  return { avatar, mergedPrs: u.pullRequests.totalCount, commits: u.contributionsCollection.totalCommitContributions, calendar: u.contributionsCollection.contributionCalendar, prs, external: [...new Set(d.merged.nodes.map((p) => p.repository?.nameWithOwner).filter(Boolean))] };
+  return { mergedPrs: u.pullRequests.totalCount, commits: u.contributionsCollection.totalCommitContributions, calendar: u.contributionsCollection.contributionCalendar, prs, external: [...new Set(d.merged.nodes.map((p) => p.repository?.nameWithOwner).filter(Boolean))] };
 }
 
-function hero(h, gh) {
-  const H = 250, ax = 112, ay = 125, r = 58;
-  let x = 204, chips = "";
-  h.chips.forEach((s) => { const [svg, w] = chip(x, 170, s); chips += svg; x += w + 8; });
+function hero(h) {
+  const H = 230;
+  let x = 40, chips = "";
+  h.chips.forEach((s) => { const [svg, w] = chip(x, 160, s); chips += svg; x += w + 8; });
   const pill = monoW(h.status, 12) + 44;
-  const body = `
-<circle cx="${ax}" cy="${ay}" r="${r + 9}" fill="none" stroke="rgba(197,244,103,0.16)" stroke-width="1.5"/>
-<circle class="ring" cx="${ax}" cy="${ay}" r="${r + 9}" fill="none" stroke="${C.lime}" stroke-width="2" stroke-linecap="round" stroke-dasharray="70 360"/>
-<clipPath id="hero-av"><circle cx="${ax}" cy="${ay}" r="${r}"/></clipPath>
-<image class="in" href="${gh.avatar}" x="${ax - r}" y="${ay - r}" width="${r * 2}" height="${r * 2}" clip-path="url(#hero-av)" preserveAspectRatio="xMidYMid slice"/>
-<g class="in" style="animation-delay:.1s">${t(204, 80, `@${data.login}`, { size: 13, font: MONO, fill: C.lime, ls: 0.5 })}
-${t(202, 126, h.name, { size: 46, weight: 800, ls: -1.4 })}
-${t(204, 154, h.role, { size: 16, fill: C.muted })}</g>
-<g class="in" style="animation-delay:.25s">${chips}</g>
-<g class="in" style="animation-delay:.35s">${t(952, 104, h.stat, { size: 54, weight: 800, fill: C.lime, anchor: "end", ls: -1.5 })}
-${label(952, 128, h.statLabel, { anchor: "end", ls: 1.6 })}
-${t(952, 149, h.statNote, { size: 13, fill: C.muted, anchor: "end" })}</g>
-<g class="in" style="animation-delay:.45s"><rect x="${952 - pill}" y="169" width="${pill}" height="28" rx="14" fill="rgba(197,244,103,0.1)" stroke="rgba(197,244,103,0.35)"/>
-<circle class="pulse" cx="${952 - pill + 18}" cy="183" r="4" fill="${C.lime}"/>
-${t(938, 187, h.status, { size: 12, font: MONO, fill: C.lime, anchor: "end" })}</g>`;
-  return frame({ h: H, id: "hero", label: `${h.name}, ${h.role}. ${h.chips.join(", ")}. ${h.stat} ${h.statLabel.toLowerCase()}, ${h.statNote}. Status: ${h.status}.`, body, css: `.ring{transform-origin:${ax}px ${ay}px;animation:spin 9s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.pulse{transform-origin:center;transform-box:fill-box;animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.35;transform:scale(1.5)}}` });
+  const body = `<g class="in">${t(40, 66, `@${data.login}`, { size: 13, font: MONO, fill: C.lime, ls: 0.5 })}
+${t(37, 116, h.name, { size: 50, weight: 800, ls: -1.6 })}
+${t(40, 144, h.role, { size: 16.5, fill: C.muted })}</g>
+<g class="in" style="animation-delay:.15s">${chips}</g>
+<g class="in" style="animation-delay:.3s">${t(960, 96, h.stat, { size: 56, weight: 800, fill: C.lime, anchor: "end", ls: -1.5 })}
+${label(960, 120, h.statLabel, { anchor: "end", ls: 1.6 })}
+${t(960, 141, h.statNote, { size: 13, fill: C.muted, anchor: "end" })}</g>
+<g class="in" style="animation-delay:.45s"><rect x="${960 - pill}" y="159" width="${pill}" height="28" rx="14" fill="rgba(197,244,103,0.1)" stroke="rgba(197,244,103,0.35)"/>
+<circle class="pulse" cx="${960 - pill + 18}" cy="173" r="4" fill="${C.lime}"/>
+${t(946, 177, h.status, { size: 12, font: MONO, fill: C.lime, anchor: "end" })}</g>`;
+  return frame({ h: H, id: "hero", label: `${h.name}, ${h.role}. ${h.chips.join(", ")}. ${h.stat} ${h.statLabel.toLowerCase()}, ${h.statNote}. Status: ${h.status}.`, body, css: `.pulse{transform-origin:center;transform-box:fill-box;animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.35;transform:scale(1.5)}}` });
 }
 
 function link(l) {
-  const w = 192, h = 64;
-  const body = `${label(18, 26, l.label, { ls: 1.3 })}${t(174, 26, "↗", { size: 13, font: MONO, fill: C.lime, anchor: "end" })}
+  const w = 240, h = 64;
+  const body = `${label(18, 26, l.label, { ls: 1.3 })}${t(w - 18, 26, "↗", { size: 13, font: MONO, fill: C.lime, anchor: "end" })}
 ${t(18, 47, l.value, { size: [...l.value].length > 14 ? 13 : 14.5, font: MONO, fill: C.text })}`;
   return frame({ w, h, id: l.file, glow: [1, 0], label: `${l.label}: ${l.value}`, body });
 }
 
 function impact(s) {
-  const tw = 301, th = 118, gap = 15, x0 = 32, y0 = 72;
+  const tw = 301, th = 118, gap = 15, x0 = 32, y0 = 32;
   const rows = Math.ceil(s.items.length / 3), H = y0 + rows * (th + gap) - gap + 32;
   const tiles = s.items.map((it, i) => {
     const x = x0 + (i % 3) * (tw + gap), y = y0 + Math.floor(i / 3) * (th + gap);
@@ -145,7 +138,7 @@ function impact(s) {
 ${t(x + 20, y + 46, it.value, { size: 34, weight: 800, fill: C.lime, ls: -1 })}
 ${lines.map((ln, j) => t(x + 20, y + 74 + j * 19, ln, { size: 13.5, fill: C.muted })).join("")}</g>`;
   }).join("\n");
-  return frame({ h: H, id: "impact", glow: [0.1, 0], label: `${s.title}: ` + s.items.map((i) => `${i.value} ${i.label}`).join("; ") + ".", body: header(s.title, s.note) + tiles });
+  return frame({ h: H, id: "impact", glow: [0.1, 0], label: "Impact in numbers: " + s.items.map((i) => `${i.value} ${i.label}`).join("; ") + ".", body: tiles });
 }
 
 function signal(gh) {
@@ -156,7 +149,7 @@ function signal(gh) {
     { label: "PRS MERGED", value: fmt(gh.mergedPrs), note: "across GitHub", ratio: Math.min(1, gh.mergedPrs / 50) },
     { label: "OPEN SOURCE", value: fmt(gh.external.length), note: gh.external.length ? gh.external.slice(0, 2).join(", ") : "projects contributed to", ratio: Math.min(1, gh.external.length / 5) },
   ];
-  const body = `${header("Profile signal", "LIVE FROM GITHUB · UPDATED DAILY")}
+  const body = `${header("Profile signal", "LAST 12 MONTHS")}
 ${tiles.map((tl, i) => {
     const x = x0 + i * (tw + gap), bar = Math.max(6, Math.round((tw - 36) * tl.ratio));
     return `<g class="in" style="animation-delay:${0.1 + i * 0.1}s"><rect x="${x}" y="68" width="${tw}" height="100" rx="14" fill="${C.tile}" stroke="${C.line}"/>
@@ -204,9 +197,9 @@ function span(from, to) {
 }
 
 // Timeline card for experience and education: dates on the left, a lime rail, details on the right.
-function timeline(s, id) {
+function timeline(s, id, title) {
   const xr = 236, xd = 270, maxX = 968, textW = maxX - xd;
-  let y = 84, body = header(s.title, s.note);
+  let y = 36, body = "";
   const blocks = s.items.map((it, i) => {
     const top = y;
     let g = `${t(32, y + 16, `${showDate(it.from)} —`, { size: 12.5, font: MONO, fill: C.lime })}${t(32, y + 34, showDate(it.to), { size: 12.5, font: MONO, fill: C.lime })}${s.showSpan === false ? "" : t(32, y + 54, span(it.from, it.to), { size: 12, fill: C.faint })}`;
@@ -228,12 +221,14 @@ function timeline(s, id) {
   const H = y + 34;
   const rail = `<line x1="${xr}" y1="${blocks[0].top + 11}" x2="${xr}" y2="${blocks[blocks.length - 1].top + 11}" stroke="rgba(197,244,103,0.25)" stroke-width="2"/><line class="rail" x1="${xr}" y1="${blocks[0].top + 11}" x2="${xr}" y2="${blocks[blocks.length - 1].top + 11}" stroke="${C.lime}" stroke-width="2"/>`;
   body += rail + blocks.map((b) => b.svg).join("\n");
-  return frame({ h: H, id, glow: [0.95, 0], label: `${s.title}. ` + s.items.map((it) => `${it.role}, ${it.org}, ${showDate(it.from)} to ${showDate(it.to)}: ${it.points.join(" ")}`).join(" "), body, css: `.rail{stroke-dasharray:2000;stroke-dashoffset:2000;animation:draw 2.4s ease-out .2s forwards}@keyframes draw{to{stroke-dashoffset:0}}` });
+  return frame({ h: H, id, glow: [0.95, 0], label: `${title}. ` + s.items.map((it) => `${it.role}, ${it.org}, ${showDate(it.from)} to ${showDate(it.to)}: ${it.points.join(" ")}`).join(" "), body, css: `.rail{stroke-dasharray:2000;stroke-dashoffset:2000;animation:draw 2.4s ease-out .2s forwards}@keyframes draw{to{stroke-dashoffset:0}}` });
 }
 
-function section(file, title, note) {
-  const body = `<rect x="32" y="27" width="4" height="22" rx="2" fill="${C.lime}"/>${t(48, 45, title, { size: 21, weight: 700 })}${label(968, 44, note, { anchor: "end" })}`;
-  return frame({ h: 76, id: file, glow: [0, 0], label: title, body });
+function section(key, s) {
+  const hint = "CLICK TO OPEN / CLOSE";
+  const body = `<rect x="24" y="22" width="4" height="24" rx="2" fill="${C.lime}"/>${t(40, 42, s.title, { size: 21, weight: 700 })}
+${label(40 + sansW(s.title, 21, true) + 18, 41, s.note)}${label(958, 41, hint, { anchor: "end", fill: C.lime })}`;
+  return frame({ w: 980, h: 68, id: `section-${key}`, glow: [0, 0], label: `${s.title} (${hint.toLowerCase()})`, body });
 }
 
 function caseCard(c) {
@@ -256,7 +251,7 @@ ${lines.map((ln, i) => t(28, 116 + i * 21, ln, { size: 13.5, fill: C.muted })).j
 
 function openSource(gh) {
   const rows = gh.prs.slice(0, 5);
-  let y = 76;
+  let y = 32;
   const items = rows.map((p, i) => {
     const merged = p.state === "MERGED", top = y;
     const date = new Date(merged ? p.mergedAt : p.createdAt).toLocaleString("en-US", { month: "short", year: "numeric", timeZone: "UTC" });
@@ -270,21 +265,44 @@ ${t(946, top + 58, `${date} · +${fmt(p.additions)} lines`, { size: 12, font: MO
     return `<g class="in" style="animation-delay:${(0.1 + i * 0.1).toFixed(2)}s">${g}</g>`;
   });
   if (!rows.length) { items.push(t(32, 100, "First contributions coming soon.", { size: 15, fill: C.muted })); y += 40; }
-  const H = y - 12 + 32;
-  const lead = gh.external.includes("filamentphp/filament") ? "SERBIAN TRANSLATOR · FILAMENT" : "LIVE FROM GITHUB";
-  return frame({ h: H, id: "opensource", glow: [0.9, 0], label: "Open source contributions: " + rows.map((p) => `${p.title} in ${p.repository.nameWithOwner} (${p.state === "MERGED" ? "merged" : "in review"})`).join("; ") + ".", body: header("Open source", lead) + items.join("\n") });
+  const H = y - 12 + 28;
+  return frame({ h: H, id: "opensource", glow: [0.9, 0], label: "Open source contributions: " + rows.map((p) => `${p.title} in ${p.repository.nameWithOwner} (${p.state === "MERGED" ? "merged" : "in review"})`).join("; ") + ".", body: items.join("\n") });
 }
 
+// Same look as the stack.json window on pudar.me: a terminal bar, lime keys, white values, muted JSON punctuation.
 function stack(groups) {
-  const X0 = 190, XMAX = 968;
-  let y = 76, rows = "";
+  const size = 15.5, cw = size * 0.6, lh = 29.5, px = 28, bar = 44, maxCh = Math.floor((W - 2 * px) / cw) - 2;
+  const lines = [[{ s: "{", c: C.faint }]];
   groups.forEach((g, gi) => {
-    const [chips, bottom] = chipRow(X0, y, g.items, XMAX);
-    rows += `<g class="in" style="animation-delay:${(0.08 * gi).toFixed(2)}s">${t(32, y + 18, `"${g.key}"`, { size: 13, font: MONO, fill: C.lime })}${chips}</g>`;
-    y = bottom + 16;
+    let line = [{ s: "  " }, { s: '"', c: C.faint }, { s: g.key, c: C.lime }, { s: '": [', c: C.faint }], used = 2 + g.key.length + 5;
+    g.items.forEach((it, i) => {
+      const end = i < g.items.length - 1 ? '",' : gi < groups.length - 1 ? '"],' : '"]';
+      const unit = [{ s: '"', c: C.faint }, { s: it, c: C.text }, { s: end, c: C.faint }], len = it.length + 1 + end.length + 1;
+      if (used + len > maxCh) { lines.push(line); line = [{ s: "    " }]; used = 4; }
+      line.push(...unit, { s: " " }); used += len;
+    });
+    lines.push(line);
   });
-  const H = y - 16 + 32;
-  return frame({ h: H, id: "stack", glow: [0.9, 0], label: "Stack. " + groups.map((g) => `${g.key}: ${g.items.join(", ")}`).join(". ") + ".", body: header("Stack", `${groups.reduce((n, g) => n + g.items.length, 0)} TOOLS · SAME LIST AS PUDAR.ME`) + rows });
+  lines.push([{ s: "}", c: C.faint }]);
+  const H = bar + 26 + lines.length * lh + 18;
+  const code = lines.map((ln, i) => `<text class="in" style="animation-delay:${(0.04 * i).toFixed(2)}s" x="${px}" y="${bar + 26 + (i + 0.72) * lh}" font-family="${MONO}" font-size="${size}" xml:space="preserve">${ln.map((p) => (p.c ? `<tspan fill="${p.c}">${esc(p.s)}</tspan>` : esc(p.s))).join("")}</text>`).join("\n");
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc("Stack. " + groups.map((g) => `${g.key}: ${g.items.join(", ")}`).join(". ") + ".")}">
+<style>
+.in{opacity:0;animation:in .6s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateX(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<clipPath id="stack-clip"><rect width="${W}" height="${H}" rx="20"/></clipPath>
+<g clip-path="url(#stack-clip)">
+<rect width="${W}" height="${H}" fill="#121416"/>
+<rect width="${W}" height="${bar}" fill="#24272b"/><rect y="${bar}" width="${W}" height="1" fill="${C.line}"/>
+<circle cx="22" cy="22" r="5.5" fill="#ff5f57"/><circle cx="41" cy="22" r="5.5" fill="#febc2e"/><circle cx="60" cy="22" r="5.5" fill="#28c840"/>
+${t(82, 27, "~/pudar.me — cat stack.json", { size: 13, font: MONO, fill: "rgba(243,244,242,0.55)" })}
+${code}
+</g>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="19.5" fill="none" stroke="rgba(197,244,103,0.35)"/>
+</svg>
+`;
 }
 
 function cta(c, status) {
@@ -298,19 +316,18 @@ ${t(968, 140, "write to me ↗", { size: 13, font: MONO, fill: C.faint, anchor: 
 
 const gh = await loadGitHub(data.login);
 const files = {
-  "hero.svg": hero(data.hero, gh),
+  "hero.svg": hero(data.hero),
   ...Object.fromEntries(data.links.map((l) => [`${l.file}.svg`, link(l)])),
+  ...Object.fromEntries(Object.entries(data.sections).map(([key, sec]) => [`section-${key}.svg`, section(key, sec)])),
   "impact.svg": impact(data.impact),
   "signal.svg": signal(gh),
   "activity.svg": activity(gh),
-  "experience.svg": timeline(data.experience, "experience"),
-  "section-cases.svg": section("section-cases", "Case studies", "HOW I BUILT THEM · PUDAR.ME"),
+  "experience.svg": timeline(data.experience, "experience", data.sections.experience.title),
   ...Object.fromEntries(data.cases.map((c) => [`${c.file}.svg`, caseCard(c)])),
-  "section-projects.svg": section("section-projects", "Selected projects", "PRODUCTS AND CLIENT WORK"),
   ...Object.fromEntries(data.projects.map((p) => [`${p.file}.svg`, projectCard(p)])),
   "opensource.svg": openSource(gh),
   "stack.svg": stack(data.stack),
-  "education.svg": timeline(data.education, "education"),
+  "education.svg": timeline(data.education, "education", data.sections.education.title),
   "cta.svg": cta(data.cta, data.hero.status),
 };
 const keep = new Set(Object.keys(files));

@@ -35,21 +35,13 @@
       "url": "https://x.com/dusanpudar"
     },
     {
-      "file": "link-dev",
-      "label": "DEV.TO",
-      "value": "@dusanpudar",
-      "url": "https://dev.to/dusanpudar"
-    },
-    {
       "file": "link-email",
       "label": "EMAIL",
-      "value": "contact@pudar.me",
-      "url": "mailto:contact@pudar.me"
+      "value": "dusan@pudar.me",
+      "url": "mailto:dusan@pudar.me"
     }
   ],
   "impact": {
-    "title": "Impact in numbers",
-    "note": "FROM PRODUCTION WORK",
     "items": [
       {
         "value": "300+",
@@ -78,8 +70,6 @@
     ]
   },
   "experience": {
-    "title": "Experience",
-    "note": "SINCE 2019",
     "items": [
       {
         "from": "2025-03",
@@ -194,6 +184,75 @@
   ],
   "projects": [
     {
+      "file": "project-epl",
+      "tag": "DAFABET · 10 MARKETS",
+      "host": "cmkt.dafapromo.com",
+      "url": "https://cmkt.dafapromo.com/sport/en/",
+      "title": "EPL sports promo",
+      "text": "Premier League betting promo localized for 10 markets: USP icon section, CTA logic per market and a trust footer with local payment-method logos.",
+      "chips": [
+        "PHP",
+        "JavaScript",
+        "jQuery",
+        "GitLab CI/CD"
+      ]
+    },
+    {
+      "file": "project-sportsbook",
+      "tag": "DAFABET · 7 MARKETS",
+      "host": "sportsbook",
+      "title": "Sportsbook homepage & registration",
+      "text": "Celtic FC-themed sportsbook homepage with category navigation and a full registration form with field validation, localized across 7 markets.",
+      "chips": [
+        "PHP",
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "file": "project-ipl",
+      "tag": "DAFABET · 3 MARKETS",
+      "host": "cmkt.dafapromo.com",
+      "url": "https://cmkt.dafapromo.com/IPL/pk/",
+      "title": "IPL jackpot campaign",
+      "text": "Cricket promo for India, Pakistan and Bangladesh with a rotating headline slider and per-market translation files.",
+      "chips": [
+        "PHP",
+        "JavaScript",
+        "jQuery",
+        "GitLab CI/CD"
+      ]
+    },
+    {
+      "file": "project-nba",
+      "tag": "DAFABET · PREDICTION GAME",
+      "host": "dafaleague.com",
+      "url": "https://www.dafaleague.com/2026/playoffs-bracket-championship/en/",
+      "title": "NBA playoffs bracket",
+      "text": "Bracket prediction game from Round 1 to the Finals: multi-language templates, a live countdown and per-matchup score pickers.",
+      "chips": [
+        "PHP",
+        "JavaScript",
+        "jQuery",
+        "CMS"
+      ]
+    },
+    {
+      "file": "project-doubledice",
+      "tag": "DAFABET · WORDPRESS",
+      "host": "doublediceaffiliates.com",
+      "url": "https://www.doublediceaffiliates.com/",
+      "title": "Double Dice Affiliates",
+      "text": "Custom WordPress affiliate site where ACF Pro options pages let editors change every heading, text, image and CTA without touching code.",
+      "chips": [
+        "WordPress",
+        "ACF Pro",
+        "PHP",
+        "jQuery"
+      ]
+    },
+    {
       "file": "project-novcanik",
       "tag": "PERSONAL PRODUCT",
       "host": "private PWA",
@@ -204,45 +263,6 @@
         "TypeScript",
         "Supabase",
         "PWA"
-      ]
-    },
-    {
-      "file": "project-epozivnica",
-      "tag": "LIVE BUSINESS",
-      "host": "epozivnica.org",
-      "url": "https://epozivnica.org/",
-      "title": "epozivnica.org",
-      "text": "Personalized digital invitations for weddings, christenings and birthdays, ready in 24 to 48 hours. Orders go through a Google Apps Script backend.",
-      "chips": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Apps Script"
-      ]
-    },
-    {
-      "file": "project-gempages",
-      "tag": "SHOPIFY",
-      "host": "GemPages",
-      "title": "Product landing page",
-      "text": "Conversion-focused Shopify page: comparison table, FAQ, lazy-loaded video. Hero banners cut from ~7 MB to ~100 KB; PageSpeed 98, SEO and Accessibility 100.",
-      "chips": [
-        "Shopify",
-        "GemPages",
-        "SEO"
-      ]
-    },
-    {
-      "file": "project-kliker",
-      "tag": "MULTI-MARKET",
-      "host": "klikercenter.si",
-      "url": "https://klikercenter.si/",
-      "title": "Kliker IT Centar",
-      "text": "WordPress sites for a kids’ robotics-education franchise across regional markets, with Make automations for course registrations and a diploma dashboard.",
-      "chips": [
-        "WordPress",
-        "Elementor",
-        "Make"
       ]
     }
   ],
@@ -339,8 +359,6 @@
     }
   ],
   "education": {
-    "title": "Education",
-    "note": "COMPUTER ENGINEERING",
     "items": [
       {
         "from": "2024-10",
@@ -378,7 +396,41 @@
   "cta": {
     "title": "Let's build something fast.",
     "text": "Open to remote, hybrid or on-site roles · Belgrade, Serbia",
-    "email": "contact@pudar.me",
+    "email": "dusan@pudar.me",
     "site": "pudar.me"
+  },
+  "sections": {
+    "impact": {
+      "title": "Impact in numbers",
+      "note": "FROM PRODUCTION WORK"
+    },
+    "github": {
+      "title": "Live from GitHub",
+      "note": "UPDATED DAILY"
+    },
+    "experience": {
+      "title": "Experience",
+      "note": "SINCE 2019"
+    },
+    "cases": {
+      "title": "Case studies",
+      "note": "HOW I BUILT THEM"
+    },
+    "projects": {
+      "title": "Key projects",
+      "note": "DAFABET AND PRODUCTS"
+    },
+    "opensource": {
+      "title": "Open source",
+      "note": "SERBIAN TRANSLATOR · FILAMENT"
+    },
+    "stack": {
+      "title": "Stack",
+      "note": "SAME LIST AS PUDAR.ME"
+    },
+    "education": {
+      "title": "Education",
+      "note": "COMPUTER ENGINEERING"
+    }
   }
 }
