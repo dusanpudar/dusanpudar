@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="355" viewBox="0 0 1000 355" role="img" aria-label="Impact in numbers: 300+ live landing pages on one shared header and footer template; 15 min to update the whole page network, instead of a full working day; 17 languages in one weekly campaign, from shared PHP views; −55% code per weekly release: 9,165 → 4,086 lines; 200+ support and development tickets resolved on time; 100 Real Experience Score on pudar.me, measured on real visits.">
+<style>
+.glow{animation:drift 14s ease-in-out infinite alternate}
+.sweep{animation:sweep 8s ease-in-out infinite}
+.in{opacity:0;animation:in .8s ease-out forwards}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-120px,54px)}}
+@keyframes sweep{0%,55%{transform:translateX(-1000px)}100%{transform:translateX(1000px)}}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<defs>
+<clipPath id="impact-clip"><rect width="1000" height="355" rx="20"/></clipPath>
+<radialGradient id="impact-glow" cx="0.1" cy="0" r="0.7"><stop offset="0" stop-color="#c5f467" stop-opacity="0.2"/><stop offset="0.45" stop-color="#c5f467" stop-opacity="0.05"/><stop offset="1" stop-color="#c5f467" stop-opacity="0"/></radialGradient>
+<linearGradient id="impact-sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.045"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="impact-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c5f467" stop-opacity="0.45"/><stop offset="0.35" stop-color="#f3f4f2" stop-opacity="0.08"/><stop offset="1" stop-color="#f3f4f2" stop-opacity="0.05"/></linearGradient>
+</defs>
+<g clip-path="url(#impact-clip)">
+<rect width="1000" height="355" fill="#141618"/>
+<rect class="glow" x="-200" y="-177.5" width="1400" height="710" fill="url(#impact-glow)"/>
+<rect class="sweep" width="1000" height="355" fill="url(#impact-sweep)" transform="skewX(-20)"/>
+<g class="in"><text x="32" y="46" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#f3f4f2">Impact in numbers</text><text x="968" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.4" fill="rgba(243,244,242,0.42)">FROM PRODUCTION WORK</text></g><g class="in" style="animation-delay:0.10s"><rect x="32" y="72" width="301" height="118" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
+<rect x="32" y="90" width="3" height="30" rx="1.5" fill="#c5f467"/>
+<text x="52" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#c5f467">300+</text>
+<text x="52" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="rgba(243,244,242,0.66)">live landing pages on one shared header</text><text x="52" y="165" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="rgba(243,244,242,0.66)">and footer template</text></g>
+<g class="in" style="animation-delay:0.18s"><rect x="348" y="72" width="301" height="118" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
+<rect x="348" y="90" width="3" height="30" rx="1.5" fill="#c5f467"/>
+<text x="368" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#c5f467">15 min</text>
+<text x="368" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="rgba(243,244,242,0.66)">to update the whole page network,</text><text x="368" y="165" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="rgba(243,244,242,0.66)">instead of a full working day</text></g>
+<g class="in" style="animation-delay:0.26s"><rect x="664" y="72" width="301" height="118" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
+<rect x="664" y="90" width="3" height="30" rx="1.5" fill="#c5f467"/>
+<text x="684" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#c5f467">17</text>
+<text x="684" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="rgba(243,244,242,0.66)">languages in one weekly campaign, from</text><text x="684" y="165" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="rgba(243,244,242,0.66)">shared PHP views</text></g>
+<g class="in" style="animation-delay:0.34s"><rect x="32" y="205" width="301" height="118" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
+<rect x="32" y="223" width="3" height="30" rx="1.5" fill="#c5f467"/>
+<text x="52" y="251" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#c5f467">−55%</text>
+<text x="52" y="279" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="rgba(243,244,242,0.66)">code per weekly release: 9,165 → 4,086</text><text x="52" y="298" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="rgba(243,244,242,0.66)">lines</text></g>
+<g class="in" style="animation-delay:0.42s"><rect x="348" y="205" width="301" height="118" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
+<rect x="348" y="223" width="3" height="30" rx="1.5" fill="#c5f467"/>
+<text x="368" y="251" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#c5f467">200+</text>
+<text x="368" y="279" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="rgba(243,244,242,0.66)">support and development tickets</text><text x="368" y="298" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="rgba(243,244,242,0.66)">resolved on time</text></g>
+<g class="in" style="animation-delay:0.50s"><rect x="664" y="205" width="301" height="118" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
+<rect x="664" y="223" width="3" height="30" rx="1.5" fill="#c5f467"/>
+<text x="684" y="251" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#c5f467">100</text>
+<text x="684" y="279" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="rgba(243,244,242,0.66)">Real Experience Score on pudar.me,</text><text x="684" y="298" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="rgba(243,244,242,0.66)">measured on real visits</text></g>
+</g>
+<rect x="0.5" y="0.5" width="999" height="354" rx="19.5" fill="none" stroke="url(#impact-edge)"/>
+</svg>

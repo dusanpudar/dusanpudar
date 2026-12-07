@@ -1,0 +1,384 @@
+{
+  "login": "dusanpudar",
+  "hero": {
+    "name": "Dušan Pudar",
+    "role": "Web / Frontend Developer · Belgrade, Serbia",
+    "chips": [
+      "PHP",
+      "JavaScript",
+      "TypeScript",
+      "WordPress",
+      "Next.js"
+    ],
+    "stat": "300+",
+    "statLabel": "LIVE PAGES SHIPPED",
+    "statNote": "campaigns in 16 and 17 languages",
+    "status": "open to new roles"
+  },
+  "links": [
+    {
+      "file": "link-portfolio",
+      "label": "PORTFOLIO",
+      "value": "pudar.me",
+      "url": "https://pudar.me/"
+    },
+    {
+      "file": "link-linkedin",
+      "label": "LINKEDIN",
+      "value": "/in/dusanpudar",
+      "url": "https://www.linkedin.com/in/dusanpudar/"
+    },
+    {
+      "file": "link-x",
+      "label": "X",
+      "value": "@dusanpudar",
+      "url": "https://x.com/dusanpudar"
+    },
+    {
+      "file": "link-dev",
+      "label": "DEV.TO",
+      "value": "@dusanpudar",
+      "url": "https://dev.to/dusanpudar"
+    },
+    {
+      "file": "link-email",
+      "label": "EMAIL",
+      "value": "contact@pudar.me",
+      "url": "mailto:contact@pudar.me"
+    }
+  ],
+  "impact": {
+    "title": "Impact in numbers",
+    "note": "FROM PRODUCTION WORK",
+    "items": [
+      {
+        "value": "300+",
+        "label": "live landing pages on one shared header and footer template"
+      },
+      {
+        "value": "15 min",
+        "label": "to update the whole page network, instead of a full working day"
+      },
+      {
+        "value": "17",
+        "label": "languages in one weekly campaign, from shared PHP views"
+      },
+      {
+        "value": "−55%",
+        "label": "code per weekly release: 9,165 → 4,086 lines"
+      },
+      {
+        "value": "200+",
+        "label": "support and development tickets resolved on time"
+      },
+      {
+        "value": "100",
+        "label": "Real Experience Score on pudar.me, measured on real visits"
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "note": "SINCE 2019",
+    "items": [
+      {
+        "from": "2025-03",
+        "to": "2026-09",
+        "role": "Junior Web Developer",
+        "org": "Sportserve (Sportion) · Belgrade",
+        "note": "started as a trainee in March 2025",
+        "points": [
+          "Shared header and footer template behind 300+ live landing pages; one GitLab commit updates the whole network",
+          "Multilingual iGaming campaigns and prediction games in up to 17 languages, across 10+ markets",
+          "WordPress sites built from scratch with ACF, plus 200+ support and development tickets resolved on time"
+        ],
+        "chips": [
+          "PHP",
+          "JavaScript",
+          "jQuery",
+          "WordPress + ACF",
+          "GitLab CI/CD",
+          "Bannerflow"
+        ]
+      },
+      {
+        "from": "2024-08",
+        "to": "2025-03",
+        "role": "Junior Web Developer",
+        "org": "Kliker IT Centar za decu · Belgrade",
+        "points": [
+          "WordPress sites for a robotics-education franchise in 5 markets: Serbia, Montenegro, Bosnia, Slovenia and North Macedonia",
+          "Make automations that handle online course applications end to end",
+          "Staff admin dashboard with automatic certificate and diploma generation"
+        ],
+        "chips": [
+          "WordPress",
+          "Elementor",
+          "PHP",
+          "Make",
+          "Canva"
+        ]
+      },
+      {
+        "from": "2023-10",
+        "to": "2024-01",
+        "role": "Intern Junior Frontend Developer",
+        "org": "Contrimo GmbH · Belgrade",
+        "points": [
+          "UI components and data-bound views in an enterprise web app, following its existing architecture"
+        ],
+        "chips": [
+          "JavaScript",
+          "KnockoutJS",
+          "HTML5",
+          "CSS3"
+        ]
+      },
+      {
+        "from": "2019-05",
+        "to": "2021-09",
+        "role": "Freelance Graphic & Web Designer",
+        "org": "Godzilla Design · Bileća, BiH",
+        "points": [
+          "Websites and visual assets for clients, from first concept to launch"
+        ],
+        "chips": [
+          "Web design",
+          "Photoshop",
+          "WordPress"
+        ]
+      }
+    ]
+  },
+  "cases": [
+    {
+      "file": "case-template-system",
+      "tag": "TEMPLATE SYSTEM",
+      "metric": "15 min",
+      "metricLabel": "instead of a full working day",
+      "title": [
+        "One header and footer for",
+        "300+ live landing pages"
+      ]
+    },
+    {
+      "file": "case-world-cup",
+      "tag": "INTERACTIVE GAME",
+      "metric": "−70%",
+      "metricLabel": "code, now in 16 languages",
+      "title": [
+        "A drag-and-drop World Cup",
+        "bracket, rebuilt"
+      ]
+    },
+    {
+      "file": "case-celtic",
+      "tag": "REFACTOR",
+      "metric": "−55%",
+      "metricLabel": "code per weekly release",
+      "title": [
+        "A weekly Celtic FC campaign",
+        "in 17 languages"
+      ]
+    },
+    {
+      "file": "case-pudar-me",
+      "tag": "PERSONAL PRODUCT",
+      "metric": "100",
+      "metricLabel": "Real Experience Score",
+      "title": [
+        "pudar.me: a portfolio with",
+        "its own CMS and no server"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "file": "project-novcanik",
+      "tag": "PERSONAL PRODUCT",
+      "host": "private PWA",
+      "title": "Pudar Novčanik",
+      "text": "Household finance and documents app I use every day: expenses from fiscal receipt QR codes, cash, loyalty cards and documents. Works offline, with two-factor login and row-level security.",
+      "chips": [
+        "Next.js",
+        "TypeScript",
+        "Supabase",
+        "PWA"
+      ]
+    },
+    {
+      "file": "project-epozivnica",
+      "tag": "LIVE BUSINESS",
+      "host": "epozivnica.org",
+      "url": "https://epozivnica.org/",
+      "title": "epozivnica.org",
+      "text": "Personalized digital invitations for weddings, christenings and birthdays, ready in 24 to 48 hours. Orders go through a Google Apps Script backend.",
+      "chips": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Apps Script"
+      ]
+    },
+    {
+      "file": "project-gempages",
+      "tag": "SHOPIFY",
+      "host": "GemPages",
+      "title": "Product landing page",
+      "text": "Conversion-focused Shopify page: comparison table, FAQ, lazy-loaded video. Hero banners cut from ~7 MB to ~100 KB; PageSpeed 98, SEO and Accessibility 100.",
+      "chips": [
+        "Shopify",
+        "GemPages",
+        "SEO"
+      ]
+    },
+    {
+      "file": "project-kliker",
+      "tag": "MULTI-MARKET",
+      "host": "klikercenter.si",
+      "url": "https://klikercenter.si/",
+      "title": "Kliker IT Centar",
+      "text": "WordPress sites for a kids’ robotics-education franchise across regional markets, with Make automations for course registrations and a diploma dashboard.",
+      "chips": [
+        "WordPress",
+        "Elementor",
+        "Make"
+      ]
+    }
+  ],
+  "stack": [
+    {
+      "key": "core",
+      "items": [
+        "PHP",
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "SQL"
+      ]
+    },
+    {
+      "key": "front",
+      "items": [
+        "React",
+        "Next.js",
+        "jQuery",
+        "Tailwind CSS",
+        "Bootstrap",
+        "KnockoutJS",
+        "Chart.js"
+      ]
+    },
+    {
+      "key": "cms",
+      "items": [
+        "WordPress",
+        "Advanced Custom Fields",
+        "Elementor",
+        "Shopify",
+        "GemPages"
+      ]
+    },
+    {
+      "key": "back",
+      "items": [
+        "MySQL",
+        "PostgreSQL (Supabase)",
+        "MongoDB",
+        "REST APIs",
+        "Node.js",
+        "Google Apps Script"
+      ]
+    },
+    {
+      "key": "web",
+      "items": [
+        "Responsive design",
+        "Cross-browser testing",
+        "SEO",
+        "Structured data (JSON-LD)",
+        "Performance and caching",
+        "Accessibility",
+        "Multilingual sites",
+        "reCAPTCHA",
+        "Debugging"
+      ]
+    },
+    {
+      "key": "hosting",
+      "items": [
+        "Vercel",
+        "GitHub Pages",
+        "GitHub Actions",
+        "DNS and domains"
+      ]
+    },
+    {
+      "key": "tools",
+      "items": [
+        "Git",
+        "GitLab",
+        "GitHub",
+        "CI/CD",
+        "Jira",
+        "Confluence",
+        "Slack",
+        "Make (Integromat)",
+        "Bannerflow"
+      ]
+    },
+    {
+      "key": "design",
+      "items": [
+        "Figma",
+        "Web design",
+        "Photoshop",
+        "Canva"
+      ]
+    }
+  ],
+  "education": {
+    "title": "Education",
+    "note": "COMPUTER ENGINEERING",
+    "items": [
+      {
+        "from": "2024-10",
+        "to": "2026-10",
+        "role": "MASc, Computer Engineering",
+        "org": "School of Electrical and Computer Engineering of Applied Studies · Belgrade",
+        "points": [
+          "Built SportStat: a full-stack MongoDB app with a PHP backend, two REST API integrations, live search and Chart.js charts",
+          "Two professional internships and an applied research paper"
+        ],
+        "chips": [
+          "Machine Learning",
+          "Big Data",
+          "Cloud virtualization",
+          "Software security"
+        ]
+      },
+      {
+        "from": "2021-10",
+        "to": "2024-09",
+        "role": "BASc, Computer Engineering",
+        "org": "School of Electrical and Computer Engineering of Applied Studies · Belgrade",
+        "points": [
+          "Programming, web application development, databases and information systems"
+        ],
+        "chips": [
+          "Web apps",
+          "Databases",
+          "Programming"
+        ]
+      }
+    ],
+    "showSpan": false
+  },
+  "cta": {
+    "title": "Let's build something fast.",
+    "text": "Open to remote, hybrid or on-site roles · Belgrade, Serbia",
+    "email": "contact@pudar.me",
+    "site": "pudar.me"
+  }
+}
