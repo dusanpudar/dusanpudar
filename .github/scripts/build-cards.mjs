@@ -11,6 +11,10 @@ const C = { bg: "#141618", text: "#f3f4f2", muted: "rgba(243,244,242,0.66)", fai
 const SANS = "'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif";
 const MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace";
 const W = 1000;
+const IMG = path.join(ROOT, ".github/data/img");
+const MIME = { ".jpg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
+// Images are inlined: GitHub serves README SVGs as plain images, which cannot load other files.
+const img = (file) => `data:${MIME[path.extname(file)]};base64,${fs.readFileSync(path.join(IMG, file)).toString("base64")}`;
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const fmt = (n) => n.toLocaleString("en-US");
 const compact = (n) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, "")}k` : `${n}`);
@@ -103,21 +107,28 @@ async function loadGitHub(login) {
 }
 
 function hero(h) {
-  const H = 230;
+  const H = 300, pill = monoW(h.status, 12) + 44, px = 54 + monoW(`@${data.login}`, 13) + 16;
+  const about = wrap(h.about, 14.5, 610);
+  if (about.length > 3) throw new Error("Hero about text is too long");
+  const [role, ...tech] = h.headline.split(" | ");
   let x = 40, chips = "";
-  h.chips.forEach((s) => { const [svg, w] = chip(x, 160, s); chips += svg; x += w + 8; });
-  const pill = monoW(h.status, 12) + 44;
-  const body = `<g class="in">${t(40, 66, `@${data.login}`, { size: 13, font: MONO, fill: C.lime, ls: 0.5 })}
-${t(37, 116, h.name, { size: 50, weight: 800, ls: -1.6 })}
-${t(40, 144, h.role, { size: 16.5, fill: C.muted })}</g>
-<g class="in" style="animation-delay:.15s">${chips}</g>
-<g class="in" style="animation-delay:.3s">${t(960, 96, h.stat, { size: 56, weight: 800, fill: C.lime, anchor: "end", ls: -1.5 })}
-${label(960, 120, h.statLabel, { anchor: "end", ls: 1.6 })}
-${t(960, 141, h.statNote, { size: 13, fill: C.muted, anchor: "end" })}</g>
-<g class="in" style="animation-delay:.45s"><rect x="${960 - pill}" y="159" width="${pill}" height="28" rx="14" fill="rgba(197,244,103,0.1)" stroke="rgba(197,244,103,0.35)"/>
-<circle class="pulse" cx="${960 - pill + 18}" cy="173" r="4" fill="${C.lime}"/>
-${t(946, 177, h.status, { size: 12, font: MONO, fill: C.lime, anchor: "end" })}</g>`;
-  return frame({ h: H, id: "hero", label: `${h.name}, ${h.role}. ${h.chips.join(", ")}. ${h.stat} ${h.statLabel.toLowerCase()}, ${h.statNote}. Status: ${h.status}.`, body, css: `.pulse{transform-origin:center;transform-box:fill-box;animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.35;transform:scale(1.5)}}` });
+  h.chips.forEach((c) => { const [svg, w] = chip(x, 250, c); chips += svg; x += w + 8; });
+  const pw = 212, ph = Math.round(pw * 470 / 328);
+  const body = `<circle cx="836" cy="196" r="128" fill="rgba(197,244,103,0.07)"/>
+<circle class="spin" cx="836" cy="196" r="146" fill="none" stroke="rgba(197,244,103,0.35)" stroke-width="1.2" stroke-dasharray="3 9"/>
+${t(700, 92, "</>", { size: 18, font: MONO, fill: "rgba(197,244,103,0.55)", cls: "float" })}${t(948, 70, "{ }", { size: 16, font: MONO, fill: "rgba(243,244,242,0.3)", cls: "float", style: "animation-delay:1.5s" })}${t(962, 250, ";", { size: 20, font: MONO, fill: "rgba(197,244,103,0.45)", cls: "float", style: "animation-delay:.8s" })}
+<g class="in" style="animation-delay:.2s"><image href="${img(h.portrait)}" x="${836 - pw / 2}" y="${H - ph + 22}" width="${pw}" height="${ph}"/></g>
+<g class="in">${t(40, 62, `@${data.login}`, { size: 13, font: MONO, fill: C.lime, ls: 0.5 })}
+<rect x="${px}" y="44" width="${pill}" height="26" rx="13" fill="rgba(197,244,103,0.1)" stroke="rgba(197,244,103,0.35)"/>
+<circle class="pulse" cx="${px + 17}" cy="57" r="4" fill="${C.lime}"/>${t(px + pill - 14, 61, h.status, { size: 12, font: MONO, fill: C.lime, anchor: "end" })}
+${t(37, 120, h.name, { size: 52, weight: 800, ls: -1.6 })}
+<text x="40" y="152" font-family="${SANS}" font-size="17"><tspan fill="${C.text}" font-weight="600">${esc(role)}</tspan>${tech.length ? `<tspan fill="${C.lime}">  |  </tspan><tspan fill="${C.muted}">${esc(tech.join(" | ")).replace(/ • /g, `</tspan><tspan fill="${C.lime}"> • </tspan><tspan fill="${C.muted}">`)}</tspan>` : ""}</text></g>
+<g class="in" style="animation-delay:.15s">${about.map((ln, i) => t(40, 186 + i * 22, ln, { size: 14.5, fill: C.muted })).join("")}</g>
+<g class="in" style="animation-delay:.3s">${chips}</g>`;
+  return frame({ h: H, id: "hero", glow: [0.88, 0.6], label: `${h.name}, ${h.headline}. ${h.about} Status: ${h.status}.`, body,
+    css: `.pulse{transform-origin:center;transform-box:fill-box;animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.35;transform:scale(1.5)}}
+.spin{transform-origin:836px 196px;animation:spin 60s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.float{animation:float 5s ease-in-out infinite alternate}@keyframes float{to{transform:translateY(-8px)}}` });
 }
 
 function link(l) {
@@ -241,12 +252,15 @@ function caseCard(c) {
 function projectCard(p) {
   const lines = wrap(p.text, 13.5, 424);
   if (lines.length > 4) throw new Error(`Project text too long: ${p.title}`);
-  const [chips] = chipRow(28, 116 + 3 * 21 + 26, p.chips, 452);
-  const body = `<g class="in">${label(28, 42, p.tag, { fill: C.lime, ls: 1.5 })}${t(452, 42, `${p.host}${p.url ? " ↗" : ""}`, { size: 12, font: MONO, fill: C.faint, anchor: "end" })}</g>
-<g class="in" style="animation-delay:.12s">${t(27, 84, p.title, { size: 24, weight: 800, ls: -0.6 })}
-${lines.map((ln, i) => t(28, 116 + i * 21, ln, { size: 13.5, fill: C.muted })).join("")}</g>
+  const ty = 296, [chips] = chipRow(28, ty + 66 + 3 * 21 + 24, p.chips, 452);
+  const body = `<clipPath id="${p.file}-shot"><rect x="16" y="16" width="448" height="252" rx="12"/></clipPath>
+<g class="in"><image href="${img(p.image)}" x="16" y="16" width="448" height="252" preserveAspectRatio="xMidYMid slice" clip-path="url(#${p.file}-shot)"/>
+<rect x="16.5" y="16.5" width="447" height="251" rx="11.5" fill="none" stroke="${C.line}"/></g>
+<g class="in" style="animation-delay:.12s">${label(28, ty, p.tag, { fill: C.lime, ls: 1.5 })}${t(452, ty, `${p.host}${p.url ? " ↗" : ""}`, { size: 12, font: MONO, fill: C.faint, anchor: "end" })}
+${t(27, ty + 36, p.title, { size: 23, weight: 800, ls: -0.6 })}
+${lines.map((ln, i) => t(28, ty + 66 + i * 21, ln, { size: 13.5, fill: C.muted })).join("")}</g>
 <g class="in" style="animation-delay:.24s">${chips}</g>`;
-  return frame({ w: 480, h: 116 + 3 * 21 + 26 + 26 + 30, id: p.file, glow: [0.95, 0], label: `${p.title}: ${p.text} Stack: ${p.chips.join(", ")}.`, body });
+  return frame({ w: 480, h: ty + 66 + 3 * 21 + 24 + 26 + 28, id: p.file, glow: [0.95, 1], label: `${p.title}: ${p.text} Stack: ${p.chips.join(", ")}.`, body });
 }
 
 function openSource(gh) {

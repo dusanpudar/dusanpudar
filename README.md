@@ -1,4 +1,4 @@
-<a href="https://pudar.me/"><img src="assets/hero.svg" width="100%" alt="Dušan Pudar, Web / Frontend Developer from Belgrade, Serbia. PHP, JavaScript, TypeScript, WordPress, Next.js. 300+ live pages shipped, campaigns in 16 and 17 languages. Open to new roles."></a>
+<a href="https://pudar.me/"><img src="assets/hero.svg" width="100%" alt="Dušan Pudar, Web / Frontend Developer: PHP, JavaScript, WordPress. I build multilingual, production-ready iGaming websites and promotional platforms. Master Engineer of Electrical and Computer Engineering, based in Belgrade, Serbia. Open to new roles."></a>
 
 <p>
   <a href="https://pudar.me/"><img src="assets/link-portfolio.svg" width="24.3%" alt="Portfolio: pudar.me"></a>
@@ -38,11 +38,9 @@
 <details>
 <summary><picture><img src="assets/section-projects.svg" width="96%" align="top" alt="Key projects"></picture></summary>
 <br>
-<a href="https://cmkt.dafapromo.com/sport/en/"><img src="assets/project-epl.svg" width="49%" alt="Dafabet EPL sports promo, localized for 10 markets"></a>
-<a href="https://pudar.me/#projects"><img src="assets/project-sportsbook.svg" width="49%" alt="Dafabet sportsbook homepage and registration, localized across 7 markets"></a>
-<a href="https://cmkt.dafapromo.com/IPL/pk/"><img src="assets/project-ipl.svg" width="49%" alt="Dafabet IPL jackpot campaign for India, Pakistan and Bangladesh"></a>
-<a href="https://www.dafaleague.com/2026/playoffs-bracket-championship/en/"><img src="assets/project-nba.svg" width="49%" alt="Dafabet NBA playoffs bracket prediction game"></a>
-<a href="https://www.doublediceaffiliates.com/"><img src="assets/project-doubledice.svg" width="49%" alt="Double Dice Affiliates: a custom WordPress site with ACF Pro options pages"></a>
+<a href="https://www.dafaleague.com/2026/celtic-predict-and-win/en/"><img src="assets/project-celtic.svg" width="49%" alt="Dafabet Celtic FC Prediction Challenge: a weekly campaign in 17 languages, refactored to half the code per release"></a>
+<a href="https://www.dafaleague.com/dafamillion-cup-2026/en/"><img src="assets/project-worldcup.svg" width="49%" alt="Dafabet DafaMillion Cup 2026: a multi-language World Cup prediction game with a drag-and-drop bracket"></a>
+<a href="https://pudar.me/#projects"><img src="assets/project-seo.svg" width="49%" alt="Dafabet SEO and WordPress operations across several high-traffic sites"></a>
 <a href="https://pudar.me/#projects"><img src="assets/project-novcanik.svg" width="49%" alt="Pudar Novčanik: a household finance and documents PWA built with Next.js, TypeScript and Supabase"></a>
 </details>
 

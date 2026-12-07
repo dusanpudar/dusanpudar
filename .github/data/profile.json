@@ -2,17 +2,16 @@
   "login": "dusanpudar",
   "hero": {
     "name": "Dušan Pudar",
-    "role": "Web / Frontend Developer · Belgrade, Serbia",
+    "headline": "Web / Frontend Developer | PHP • JavaScript • WordPress",
+    "about": "I build multilingual, production-ready iGaming websites and promotional platforms in PHP, JavaScript and WordPress. Master Engineer of Electrical and Computer Engineering, based in Belgrade, Serbia.",
     "chips": [
       "PHP",
       "JavaScript",
-      "TypeScript",
       "WordPress",
-      "Next.js"
+      "CMS",
+      "CI/CD"
     ],
-    "stat": "300+",
-    "statLabel": "LIVE PAGES SHIPPED",
-    "statNote": "campaigns in 16 and 17 languages",
+    "portrait": "portrait.webp",
     "status": "open to new roles"
   },
   "links": [
@@ -184,53 +183,28 @@
   ],
   "projects": [
     {
-      "file": "project-epl",
-      "tag": "DAFABET · 10 MARKETS",
-      "host": "cmkt.dafapromo.com",
-      "url": "https://cmkt.dafapromo.com/sport/en/",
-      "title": "EPL sports promo",
-      "text": "Premier League betting promo localized for 10 markets: USP icon section, CTA logic per market and a trust footer with local payment-method logos.",
-      "chips": [
-        "PHP",
-        "JavaScript",
-        "jQuery",
-        "GitLab CI/CD"
-      ]
-    },
-    {
-      "file": "project-sportsbook",
-      "tag": "DAFABET · 7 MARKETS",
-      "host": "sportsbook",
-      "title": "Sportsbook homepage & registration",
-      "text": "Celtic FC-themed sportsbook homepage with category navigation and a full registration form with field validation, localized across 7 markets.",
-      "chips": [
-        "PHP",
-        "JavaScript",
-        "HTML5",
-        "CSS3"
-      ]
-    },
-    {
-      "file": "project-ipl",
-      "tag": "DAFABET · 3 MARKETS",
-      "host": "cmkt.dafapromo.com",
-      "url": "https://cmkt.dafapromo.com/IPL/pk/",
-      "title": "IPL jackpot campaign",
-      "text": "Cricket promo for India, Pakistan and Bangladesh with a rotating headline slider and per-market translation files.",
-      "chips": [
-        "PHP",
-        "JavaScript",
-        "jQuery",
-        "GitLab CI/CD"
-      ]
-    },
-    {
-      "file": "project-nba",
-      "tag": "DAFABET · PREDICTION GAME",
+      "file": "project-celtic",
+      "image": "project-celtic.jpg",
+      "tag": "DAFABET · WEEKLY CAMPAIGN",
       "host": "dafaleague.com",
-      "url": "https://www.dafaleague.com/2026/playoffs-bracket-championship/en/",
-      "title": "NBA playoffs bracket",
-      "text": "Bracket prediction game from Round 1 to the Finals: multi-language templates, a live countdown and per-matchup score pickers.",
+      "url": "https://www.dafaleague.com/2026/celtic-predict-and-win/en/",
+      "title": "Celtic FC Prediction Challenge",
+      "text": "Weekly match-prediction campaign run all season in 17 languages, refactored to half the code per release (9,165 → 4,086 lines) with a shared PHP template system and CI/CD.",
+      "chips": [
+        "PHP",
+        "JavaScript",
+        "jQuery",
+        "GitLab CI/CD"
+      ]
+    },
+    {
+      "file": "project-worldcup",
+      "image": "project-worldcup.jpg",
+      "tag": "DAFABET · WORLD CUP GAME",
+      "host": "dafaleague.com",
+      "url": "https://www.dafaleague.com/dafamillion-cup-2026/en/",
+      "title": "DafaMillion Cup 2026",
+      "text": "Multi-language World Cup prediction game with a drag-and-drop bracket from the Group Stage to the Final and a live countdown timer, rebuilt with 70% less code.",
       "chips": [
         "PHP",
         "JavaScript",
@@ -239,25 +213,28 @@
       ]
     },
     {
-      "file": "project-doubledice",
-      "tag": "DAFABET · WORDPRESS",
-      "host": "doublediceaffiliates.com",
-      "url": "https://www.doublediceaffiliates.com/",
-      "title": "Double Dice Affiliates",
-      "text": "Custom WordPress affiliate site where ACF Pro options pages let editors change every heading, text, image and CTA without touching code.",
+      "file": "project-seo",
+      "image": "project-seo.jpg",
+      "tag": "DAFABET · CONTENT OPS",
+      "host": "internal work",
+      "url": "",
+      "title": "SEO & WordPress Operations",
+      "text": "Go-to WordPress and SEO developer across several high-traffic sites: custom ACF fields, internal-linking and redirect fixes, reusable FAQ and Read-More patterns, weekly plugin upkeep.",
       "chips": [
         "WordPress",
-        "ACF Pro",
+        "ACF",
         "PHP",
-        "jQuery"
+        "GitLab"
       ]
     },
     {
       "file": "project-novcanik",
-      "tag": "PERSONAL PRODUCT",
-      "host": "private PWA",
+      "image": "project-novcanik.jpg",
+      "tag": "PERSONAL PRODUCT · PWA",
+      "host": "private app",
+      "url": "",
       "title": "Pudar Novčanik",
-      "text": "Household finance and documents app I use every day: expenses from fiscal receipt QR codes, cash, loyalty cards and documents. Works offline, with two-factor login and row-level security.",
+      "text": "Household finance and documents app I use every day: expenses from fiscal receipt QR codes, Apple Pay and Gmail, documents, cash and loyalty cards. Works offline, with 2FA and row-level security.",
       "chips": [
         "Next.js",
         "TypeScript",
@@ -418,7 +395,7 @@
     },
     "projects": {
       "title": "Key projects",
-      "note": "DAFABET AND PRODUCTS"
+      "note": "SAME AS PUDAR.ME"
     },
     "opensource": {
       "title": "Open source",
