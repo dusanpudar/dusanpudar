@@ -30,7 +30,7 @@ const dusan = {
 
 ### `$ cat stack.json`
 
-<img src="assets/stack.svg" width="100%" alt="Stack. Languages: PHP, JavaScript, SQL. Front-end: HTML5, CSS3, jQuery, Bootstrap, Chart.js, responsive design. CMS and data: WordPress, ACF, Elementor, MySQL, MongoDB, REST APIs. Workflow: Git, GitLab CI/CD, Vercel, Jira, Confluence, Make.">
+<img src="assets/stack.svg" width="100%" alt="Stack. core: PHP, JavaScript (ES6+), TypeScript, HTML5, CSS3, SQL. front: React, Next.js, jQuery, Tailwind CSS, Bootstrap, KnockoutJS, Chart.js. cms: WordPress, Advanced Custom Fields, Elementor, Shopify, GemPages. back: MySQL, PostgreSQL (Supabase), MongoDB, REST APIs, Node.js, Google Apps Script. web: Responsive design, Cross-browser testing, SEO, Structured data (JSON-LD), Performance and caching, Accessibility, Multilingual sites, reCAPTCHA, Debugging. hosting: Vercel, GitHub Pages, GitHub Actions, DNS and domains. tools: Git, GitLab, GitHub, CI/CD, Jira, Confluence, Slack, Make (Integromat), Bannerflow. design: Figma, Web design, Photoshop, Canva.">
 
 ### `$ git log --career`
 
