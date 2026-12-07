@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="176" viewBox="0 0 1000 176" role="img" aria-label="Let's build something fast. Open to remote, hybrid or on-site roles · Belgrade, Serbia. Email contact@pudar.me, website pudar.me.">
+<style>
+.glow{animation:drift 14s ease-in-out infinite alternate}
+.sweep{animation:sweep 8s ease-in-out infinite}
+.in{opacity:0;animation:in .8s ease-out forwards}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-120px,32px)}}
+@keyframes sweep{0%,55%{transform:translateX(-1000px)}100%{transform:translateX(1000px)}}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.pulse{transform-origin:center;transform-box:fill-box;animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.35;transform:scale(1.5)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<defs>
+<clipPath id="cta-clip"><rect width="1000" height="176" rx="20"/></clipPath>
+<radialGradient id="cta-glow" cx="0.1" cy="1" r="0.7"><stop offset="0" stop-color="#c5f467" stop-opacity="0.2"/><stop offset="0.45" stop-color="#c5f467" stop-opacity="0.05"/><stop offset="1" stop-color="#c5f467" stop-opacity="0"/></radialGradient>
+<linearGradient id="cta-sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.045"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="cta-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c5f467" stop-opacity="0.45"/><stop offset="0.35" stop-color="#f3f4f2" stop-opacity="0.08"/><stop offset="1" stop-color="#f3f4f2" stop-opacity="0.05"/></linearGradient>
+</defs>
+<g clip-path="url(#cta-clip)">
+<rect width="1000" height="176" fill="#141618"/>
+<rect class="glow" x="-200" y="-88" width="1400" height="352" fill="url(#cta-glow)"/>
+<rect class="sweep" width="1000" height="176" fill="url(#cta-sweep)" transform="skewX(-20)"/>
+<g class="in"><text x="32" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#f3f4f2">Let's build something fast.</text><text x="33" y="100" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="rgba(243,244,242,0.66)">Open to remote, hybrid or on-site roles · Belgrade, Serbia</text></g>
+<g class="in" style="animation-delay:.15s"><text x="33" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16"><tspan fill="#c5f467">contact@pudar.me</tspan><tspan fill="rgba(243,244,242,0.42)">  ·  </tspan><tspan fill="#f3f4f2">pudar.me</tspan></text></g>
+<g class="in" style="animation-delay:.3s"><rect x="801.6" y="48" width="166.39999999999998" height="28" rx="14" fill="rgba(197,244,103,0.1)" stroke="rgba(197,244,103,0.35)"/><circle class="pulse" cx="819.6" cy="62" r="4" fill="#c5f467"/><text x="954" y="66" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c5f467">open to new roles</text>
+<text x="968" y="140" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="rgba(243,244,242,0.42)">write to me ↗</text></g>
+</g>
+<rect x="0.5" y="0.5" width="999" height="175" rx="19.5" fill="none" stroke="url(#cta-edge)"/>
+</svg>

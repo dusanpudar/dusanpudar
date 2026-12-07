@@ -1,18 +1,22 @@
 <a href="https://pudar.me/"><img src="assets/hero.svg" width="100%" alt="Dušan Pudar, Web / Frontend Developer from Belgrade, Serbia. PHP, JavaScript, TypeScript, WordPress, Next.js. 300+ live pages shipped, campaigns in 16 and 17 languages. Open to new roles."></a>
 
 <p>
-  <a href="https://pudar.me/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-pudar.me-c5f467?style=for-the-badge&labelColor=17191c"></a>
-  <a href="https://www.linkedin.com/in/dusanpudar/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-dusanpudar-c5f467?style=for-the-badge&logo=linkedin&logoColor=c5f467&labelColor=17191c"></a>
-  <a href="https://x.com/dusanpudar"><img alt="X" src="https://img.shields.io/badge/x-dusanpudar-c5f467?style=for-the-badge&logo=x&logoColor=c5f467&labelColor=17191c"></a>
-  <a href="https://dev.to/dusanpudar"><img alt="DEV" src="https://img.shields.io/badge/dev.to-dusanpudar-c5f467?style=for-the-badge&logo=devdotto&logoColor=c5f467&labelColor=17191c"></a>
-  <a href="mailto:contact@pudar.me"><img alt="Email" src="https://img.shields.io/badge/email-contact@pudar.me-c5f467?style=for-the-badge&logo=maildotru&logoColor=c5f467&labelColor=17191c"></a>
+  <a href="https://pudar.me/"><img src="assets/link-portfolio.svg" width="19.4%" alt="Portfolio: pudar.me"></a>
+  <a href="https://www.linkedin.com/in/dusanpudar/"><img src="assets/link-linkedin.svg" width="19.4%" alt="LinkedIn: /in/dusanpudar"></a>
+  <a href="https://x.com/dusanpudar"><img src="assets/link-x.svg" width="19.4%" alt="X: @dusanpudar"></a>
+  <a href="https://dev.to/dusanpudar"><img src="assets/link-dev.svg" width="19.4%" alt="DEV: @dusanpudar"></a>
+  <a href="mailto:contact@pudar.me"><img src="assets/link-email.svg" width="19.4%" alt="Email: contact@pudar.me"></a>
 </p>
 
-<img src="assets/signal.svg" width="100%" alt="Profile signal, live from GitHub: contributions and commits in the last year, merged pull requests and open source projects I contributed to.">
+<img src="assets/impact.svg" width="100%" alt="Impact in numbers: 300+ live landing pages on one shared template, 15 minutes to update the whole network instead of a working day, 17 languages in one weekly campaign, 55% less code per release, 200+ tickets resolved, 100 Real Experience Score on pudar.me.">
+
+<img src="assets/signal.svg" width="100%" alt="Profile signal, live from GitHub: contributions and commits in the last year, merged pull requests and open source projects.">
 
 <img src="assets/activity.svg" width="100%" alt="Contribution activity over the last year.">
 
-### `$ ls ./case-studies`
+<img src="assets/experience.svg" width="100%" alt="Experience: Junior Web Developer at Sportserve (Sportion), Junior Web Developer at Kliker IT Centar za decu, Intern Junior Frontend Developer at Contrimo GmbH, Freelance Graphic and Web Designer at Godzilla Design.">
+
+<a href="https://pudar.me/#case-studies"><img src="assets/section-cases.svg" width="100%" alt="Case studies"></a>
 
 <p>
   <a href="https://pudar.me/case-studies/shared-header-footer-300-pages/"><img src="assets/case-template-system.svg" width="49%" alt="15 min instead of a full working day: one header and footer for 300+ live landing pages"></a>
@@ -21,26 +25,21 @@
   <a href="https://pudar.me/case-studies/pudar-me/"><img src="assets/case-pudar-me.svg" width="49%" alt="100 Real Experience Score: pudar.me, a portfolio with its own CMS and no server"></a>
 </p>
 
-### `$ cat stack.json`
+<a href="https://pudar.me/#projects"><img src="assets/section-projects.svg" width="100%" alt="Selected projects"></a>
 
-<img src="assets/stack.svg" width="100%" alt="Stack. core: PHP, JavaScript (ES6+), TypeScript, HTML5, CSS3, SQL. front: React, Next.js, jQuery, Tailwind CSS, Bootstrap, KnockoutJS, Chart.js. cms: WordPress, Advanced Custom Fields, Elementor, Shopify, GemPages. back: MySQL, PostgreSQL (Supabase), MongoDB, REST APIs, Node.js, Google Apps Script. web: Responsive design, Cross-browser testing, SEO, Structured data (JSON-LD), Performance and caching, Accessibility, Multilingual sites, reCAPTCHA, Debugging. hosting: Vercel, GitHub Pages, GitHub Actions, DNS and domains. tools: Git, GitLab, GitHub, CI/CD, Jira, Confluence, Slack, Make (Integromat), Bannerflow. design: Figma, Web design, Photoshop, Canva.">
+<p>
+  <a href="https://pudar.me/#projects"><img src="assets/project-novcanik.svg" width="49%" alt="Pudar Novčanik: a household finance and documents PWA built with Next.js, TypeScript and Supabase"></a>
+  <a href="https://epozivnica.org/"><img src="assets/project-epozivnica.svg" width="49%" alt="epozivnica.org: personalized digital invitations, ready in 24 to 48 hours"></a>
+  <a href="https://pudar.me/#projects"><img src="assets/project-gempages.svg" width="49%" alt="Shopify product landing page in GemPages: PageSpeed 98, SEO and Accessibility 100"></a>
+  <a href="https://klikercenter.si/"><img src="assets/project-kliker.svg" width="49%" alt="Kliker IT Centar: WordPress sites for a robotics-education franchise across regional markets"></a>
+</p>
 
-### `$ git log --career`
+<img src="assets/opensource.svg" width="100%" alt="Open source contributions, live from GitHub.">
 
-```diff
-+ 2025 – 2026  Junior Web Developer · Sportserve (Sportion), Belgrade
-               multilingual iGaming campaigns and landing pages, live across Europe and Asia
-+ 2024 – 2025  Junior Web Developer · Kliker IT Centar za decu
-+ 2023 – 2024  Intern Junior Frontend Developer · Contrimo GmbH, Belgrade
-+ 2019 – 2021  Freelance Graphic & Web Designer · Godzilla Design
+<img src="assets/stack.svg" width="100%" alt="Stack: languages, front-end, CMS, back-end, web, hosting, tools and design, the same list as pudar.me.">
 
-# open source
-+ 2026         Serbian translations · filamentphp/filament
-               188 missing strings in Latin and Cyrillic, merged by the maintainer
+<img src="assets/education.svg" width="100%" alt="Education: MASc and BASc in Computer Engineering, School of Electrical and Computer Engineering of Applied Studies, Belgrade.">
 
-# education
-+ 2024 – 2026  MASc, Computer Engineering
-+ 2021 – 2024  BASc, Computer Engineering
-```
+<a href="mailto:contact@pudar.me"><img src="assets/cta.svg" width="100%" alt="Let’s build something fast. Open to remote, hybrid or on-site roles. contact@pudar.me, pudar.me"></a>
 
-<sub>Most of my work is client code, so it lives in private repositories. <a href="https://pudar.me/">pudar.me</a> shows the projects and how I built them.</sub>
+<sub>Most of my work is client code, so it lives in private repositories. <a href="https://pudar.me/">pudar.me</a> shows the projects and how I built them. The cards rebuild every day from live GitHub data.</sub>

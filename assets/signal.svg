@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="196" viewBox="0 0 1000 196" role="img" aria-label="Profile signal, live from GitHub: contributions 568 in the last year; commits 538 in the last year; prs merged 19 across GitHub; open source 1 filamentphp/filament.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="196" viewBox="0 0 1000 196" role="img" aria-label="Profile signal, live from GitHub: contributions 569 in the last year; commits 538 in the last year; prs merged 19 across GitHub; open source 1 filamentphp/filament.">
 <style>
 .glow{animation:drift 14s ease-in-out infinite alternate}
-.sweep{animation:sweep 7s ease-in-out infinite}
+.sweep{animation:sweep 8s ease-in-out infinite}
 .in{opacity:0;animation:in .8s ease-out forwards}
 @keyframes drift{from{transform:translate(0,0)}to{transform:translate(-120px,35px)}}
 @keyframes sweep{0%,55%{transform:translateX(-1000px)}100%{transform:translateX(1000px)}}
@@ -12,39 +12,30 @@
 <defs>
 <clipPath id="signal-clip"><rect width="1000" height="196" rx="20"/></clipPath>
 <radialGradient id="signal-glow" cx="0.15" cy="0" r="0.7"><stop offset="0" stop-color="#c5f467" stop-opacity="0.2"/><stop offset="0.45" stop-color="#c5f467" stop-opacity="0.05"/><stop offset="1" stop-color="#c5f467" stop-opacity="0"/></radialGradient>
-<linearGradient id="signal-sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="signal-sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.045"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <linearGradient id="signal-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c5f467" stop-opacity="0.45"/><stop offset="0.35" stop-color="#f3f4f2" stop-opacity="0.08"/><stop offset="1" stop-color="#f3f4f2" stop-opacity="0.05"/></linearGradient>
 </defs>
 <g clip-path="url(#signal-clip)">
 <rect width="1000" height="196" fill="#141618"/>
 <rect class="glow" x="-200" y="-98" width="1400" height="392" fill="url(#signal-glow)"/>
 <rect class="sweep" width="1000" height="196" fill="url(#signal-sweep)" transform="skewX(-20)"/>
-<text class="in" x="32" y="44" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#f3f4f2">Profile signal</text>
-<text class="in" x="968" y="44" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1" fill="rgba(243,244,242,0.4)">LIVE FROM GITHUB · UPDATED DAILY</text>
-<g class="in" style="animation-delay:0.1s"><rect x="32" y="64" width="220" height="104" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
-<text x="50" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.4" fill="rgba(243,244,242,0.4)">CONTRIBUTIONS</text>
-<text x="49" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#f3f4f2">568</text>
-<text x="50" y="144" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="rgba(243,244,242,0.62)">in the last year</text>
-<rect x="50" y="154" width="184" height="4" rx="2" fill="rgba(243,244,242,0.07)"/>
-<rect class="bar" style="animation-delay:0.3s" x="50" y="154" width="105" height="4" rx="2" fill="#c5f467"/></g>
-<g class="in" style="animation-delay:0.2s"><rect x="268" y="64" width="220" height="104" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
-<text x="286" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.4" fill="rgba(243,244,242,0.4)">COMMITS</text>
-<text x="285" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#f3f4f2">538</text>
-<text x="286" y="144" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="rgba(243,244,242,0.62)">in the last year</text>
-<rect x="286" y="154" width="184" height="4" rx="2" fill="rgba(243,244,242,0.07)"/>
-<rect class="bar" style="animation-delay:0.42s" x="286" y="154" width="99" height="4" rx="2" fill="#c5f467"/></g>
-<g class="in" style="animation-delay:0.30000000000000004s"><rect x="504" y="64" width="220" height="104" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
-<text x="522" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.4" fill="rgba(243,244,242,0.4)">PRS MERGED</text>
-<text x="521" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#f3f4f2">19</text>
-<text x="522" y="144" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="rgba(243,244,242,0.62)">across GitHub</text>
-<rect x="522" y="154" width="184" height="4" rx="2" fill="rgba(243,244,242,0.07)"/>
-<rect class="bar" style="animation-delay:0.54s" x="522" y="154" width="70" height="4" rx="2" fill="#c5f467"/></g>
-<g class="in" style="animation-delay:0.4s"><rect x="740" y="64" width="220" height="104" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
-<text x="758" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.4" fill="rgba(243,244,242,0.4)">OPEN SOURCE</text>
-<text x="757" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#f3f4f2">1</text>
-<text x="758" y="144" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="rgba(243,244,242,0.62)">filamentphp/filament</text>
-<rect x="758" y="154" width="184" height="4" rx="2" fill="rgba(243,244,242,0.07)"/>
-<rect class="bar" style="animation-delay:0.6599999999999999s" x="758" y="154" width="37" height="4" rx="2" fill="#c5f467"/></g>
+<g class="in"><text x="32" y="46" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#f3f4f2">Profile signal</text><text x="968" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.4" fill="rgba(243,244,242,0.42)">LIVE FROM GITHUB · UPDATED DAILY</text></g>
+<g class="in" style="animation-delay:0.1s"><rect x="32" y="68" width="220" height="100" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
+<text x="50" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.4" fill="rgba(243,244,242,0.42)">CONTRIBUTIONS</text><text x="49" y="127" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#f3f4f2">569</text><text x="50" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="rgba(243,244,242,0.66)">in the last year</text>
+<rect x="50" y="156" width="184" height="4" rx="2" fill="rgba(243,244,242,0.07)"/>
+<rect class="bar" style="animation-delay:0.3s" x="50" y="156" width="105" height="4" rx="2" fill="#c5f467"/></g>
+<g class="in" style="animation-delay:0.2s"><rect x="268" y="68" width="220" height="100" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
+<text x="286" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.4" fill="rgba(243,244,242,0.42)">COMMITS</text><text x="285" y="127" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#f3f4f2">538</text><text x="286" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="rgba(243,244,242,0.66)">in the last year</text>
+<rect x="286" y="156" width="184" height="4" rx="2" fill="rgba(243,244,242,0.07)"/>
+<rect class="bar" style="animation-delay:0.42s" x="286" y="156" width="99" height="4" rx="2" fill="#c5f467"/></g>
+<g class="in" style="animation-delay:0.30000000000000004s"><rect x="504" y="68" width="220" height="100" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
+<text x="522" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.4" fill="rgba(243,244,242,0.42)">PRS MERGED</text><text x="521" y="127" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#f3f4f2">19</text><text x="522" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="rgba(243,244,242,0.66)">across GitHub</text>
+<rect x="522" y="156" width="184" height="4" rx="2" fill="rgba(243,244,242,0.07)"/>
+<rect class="bar" style="animation-delay:0.54s" x="522" y="156" width="70" height="4" rx="2" fill="#c5f467"/></g>
+<g class="in" style="animation-delay:0.4s"><rect x="740" y="68" width="220" height="100" rx="14" fill="rgba(243,244,242,0.035)" stroke="rgba(243,244,242,0.09)"/>
+<text x="758" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.4" fill="rgba(243,244,242,0.42)">OPEN SOURCE</text><text x="757" y="127" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#f3f4f2">1</text><text x="758" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="rgba(243,244,242,0.66)">filamentphp/filament</text>
+<rect x="758" y="156" width="184" height="4" rx="2" fill="rgba(243,244,242,0.07)"/>
+<rect class="bar" style="animation-delay:0.6599999999999999s" x="758" y="156" width="37" height="4" rx="2" fill="#c5f467"/></g>
 </g>
 <rect x="0.5" y="0.5" width="999" height="195" rx="19.5" fill="none" stroke="url(#signal-edge)"/>
 </svg>
