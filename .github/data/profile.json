@@ -1,0 +1,152 @@
+{
+  "login": "dusanpudar",
+  "hero": {
+    "name": "Dušan Pudar",
+    "role": "Web / Frontend Developer · Belgrade, Serbia",
+    "chips": [
+      "PHP",
+      "JavaScript",
+      "TypeScript",
+      "WordPress",
+      "Next.js"
+    ],
+    "stat": "300+",
+    "statLabel": "LIVE PAGES SHIPPED",
+    "statNote": "campaigns in 16 and 17 languages",
+    "status": "open to new roles"
+  },
+  "cases": [
+    {
+      "file": "case-template-system",
+      "tag": "TEMPLATE SYSTEM",
+      "metric": "15 min",
+      "metricLabel": "instead of a full working day",
+      "title": [
+        "One header and footer for",
+        "300+ live landing pages"
+      ]
+    },
+    {
+      "file": "case-world-cup",
+      "tag": "INTERACTIVE GAME",
+      "metric": "−70%",
+      "metricLabel": "code, now in 16 languages",
+      "title": [
+        "A drag-and-drop World Cup",
+        "bracket, rebuilt"
+      ]
+    },
+    {
+      "file": "case-celtic",
+      "tag": "REFACTOR",
+      "metric": "−55%",
+      "metricLabel": "code per weekly release",
+      "title": [
+        "A weekly Celtic FC campaign",
+        "in 17 languages"
+      ]
+    },
+    {
+      "file": "case-pudar-me",
+      "tag": "PERSONAL PRODUCT",
+      "metric": "100",
+      "metricLabel": "Real Experience Score",
+      "title": [
+        "pudar.me: a portfolio with",
+        "its own CMS and no server"
+      ]
+    }
+  ],
+  "stack": [
+    {
+      "key": "core",
+      "items": [
+        "PHP",
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "SQL"
+      ]
+    },
+    {
+      "key": "front",
+      "items": [
+        "React",
+        "Next.js",
+        "jQuery",
+        "Tailwind CSS",
+        "Bootstrap",
+        "KnockoutJS",
+        "Chart.js"
+      ]
+    },
+    {
+      "key": "cms",
+      "items": [
+        "WordPress",
+        "Advanced Custom Fields",
+        "Elementor",
+        "Shopify",
+        "GemPages"
+      ]
+    },
+    {
+      "key": "back",
+      "items": [
+        "MySQL",
+        "PostgreSQL (Supabase)",
+        "MongoDB",
+        "REST APIs",
+        "Node.js",
+        "Google Apps Script"
+      ]
+    },
+    {
+      "key": "web",
+      "items": [
+        "Responsive design",
+        "Cross-browser testing",
+        "SEO",
+        "Structured data (JSON-LD)",
+        "Performance and caching",
+        "Accessibility",
+        "Multilingual sites",
+        "reCAPTCHA",
+        "Debugging"
+      ]
+    },
+    {
+      "key": "hosting",
+      "items": [
+        "Vercel",
+        "GitHub Pages",
+        "GitHub Actions",
+        "DNS and domains"
+      ]
+    },
+    {
+      "key": "tools",
+      "items": [
+        "Git",
+        "GitLab",
+        "GitHub",
+        "CI/CD",
+        "Jira",
+        "Confluence",
+        "Slack",
+        "Make (Integromat)",
+        "Bannerflow"
+      ]
+    },
+    {
+      "key": "design",
+      "items": [
+        "Figma",
+        "Web design",
+        "Photoshop",
+        "Canva"
+      ]
+    }
+  ]
+}
