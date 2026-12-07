@@ -1,5 +1,6 @@
 // Builds every profile README card in assets/ from .github/data/profile.json and live GitHub data.
 // Run: GITHUB_TOKEN=... node .github/scripts/build-cards.mjs (Node 20+, no dependencies).
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -347,4 +348,9 @@ const files = {
 const keep = new Set(Object.keys(files));
 for (const f of fs.readdirSync(OUT)) if (f.endsWith(".svg") && !keep.has(f)) fs.rmSync(path.join(OUT, f));
 for (const [name, svg] of Object.entries(files)) fs.writeFileSync(path.join(OUT, name), svg);
+// GitHub caches README images by URL, so each card link carries a hash of its content.
+const readmePath = path.join(ROOT, "README.md");
+const readme = fs.readFileSync(readmePath, "utf8").replace(/assets\/([\w-]+\.svg)(\?v=[0-9a-f]+)?/g, (m, name) =>
+  files[name] ? `assets/${name}?v=${crypto.createHash("sha1").update(files[name]).digest("hex").slice(0, 8)}` : m);
+fs.writeFileSync(readmePath, readme);
 console.log(`Wrote ${keep.size} cards (${gh.calendar.totalContributions} contributions, ${gh.mergedPrs} merged PRs, ${gh.prs.length} open source PRs).`);
