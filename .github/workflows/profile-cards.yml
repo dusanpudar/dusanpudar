@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   build:
@@ -25,11 +26,19 @@ jobs:
       - run: node .github/scripts/build-cards.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Commit changed cards
+      - name: Commit changed cards via PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git diff --quiet -- assets README.md && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B chore/profile-cards
           git add assets README.md
           git commit -m "Refresh profile cards"
-          git push
+          git push -f origin chore/profile-cards
+          PR_URL=$(gh pr list --head chore/profile-cards --state open --json url --jq '.[0].url')
+          if [ -z "$PR_URL" ]; then
+            PR_URL=$(gh pr create --base main --head chore/profile-cards --title "chore: refresh profile cards" --body "Automated daily profile card update.")
+          fi
+          gh pr merge "$PR_URL" --squash --delete-branch

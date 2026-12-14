@@ -233,7 +233,7 @@
       "tag": "PERSONAL PRODUCT · PWA",
       "host": "private app",
       "url": "",
-      "title": "Pudar Novčanik",
+      "title": "Pudar Wallet",
       "text": "Household finance and documents app I use every day: expenses from fiscal receipt QR codes, Apple Pay and Gmail, documents, cash and loyalty cards. Works offline, with 2FA and row-level security.",
       "chips": [
         "Next.js",
