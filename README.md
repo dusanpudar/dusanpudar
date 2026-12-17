@@ -17,7 +17,7 @@
 <summary><picture><img src="assets/section-github.svg?v=55e85ccc" width="96%" align="top" alt="Live from GitHub"></picture></summary>
 <br>
 <img src="assets/signal.svg?v=d9d82935" width="100%" alt="Profile signal, live from GitHub: contributions and commits in the last year, merged pull requests and open source projects.">
-<img src="assets/activity.svg?v=dac5f6df" width="100%" alt="Contribution activity over the last year.">
+<img src="assets/activity.svg?v=79280d2a" width="100%" alt="Contribution activity over the last year.">
 </details>
 
 <details>
