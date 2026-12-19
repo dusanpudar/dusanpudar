@@ -29,10 +29,10 @@
 <details>
 <summary><picture><img src="assets/section-cases.svg?v=e2d03eb0" width="96%" align="top" alt="Case studies"></picture></summary>
 <br>
-<a href="https://pudar.me/case-studies/shared-header-footer-300-pages/"><img src="assets/case-template-system.svg?v=44497308" width="49%" alt="15 min instead of a full working day: one header and footer for 300+ live landing pages"></a>
-<a href="https://pudar.me/case-studies/world-cup-bracket-game/"><img src="assets/case-world-cup.svg?v=9504b1c2" width="49%" alt="−70% code, now in 16 languages: a drag-and-drop World Cup bracket, rebuilt"></a>
-<a href="https://pudar.me/case-studies/celtic-fc-prediction-refactor/"><img src="assets/case-celtic.svg?v=4d7c2b7f" width="49%" alt="−55% code per weekly release: a weekly Celtic FC campaign in 17 languages"></a>
-<a href="https://pudar.me/case-studies/pudar-me/"><img src="assets/case-pudar-me.svg?v=6fbe682f" width="49%" alt="100 Real Experience Score: pudar.me, a portfolio with its own CMS and no server"></a>
+<a href="https://pudar.me/blog/shared-header-footer-300-pages/"><img src="assets/case-template-system.svg?v=44497308" width="49%" alt="15 min instead of a full working day: one header and footer for 300+ live landing pages"></a>
+<a href="https://pudar.me/blog/world-cup-bracket-game/"><img src="assets/case-world-cup.svg?v=9504b1c2" width="49%" alt="−70% code, now in 16 languages: a drag-and-drop World Cup bracket, rebuilt"></a>
+<a href="https://pudar.me/blog/celtic-fc-prediction-refactor/"><img src="assets/case-celtic.svg?v=4d7c2b7f" width="49%" alt="−55% code per weekly release: a weekly Celtic FC campaign in 17 languages"></a>
+<a href="https://pudar.me/blog/pudar-me/"><img src="assets/case-pudar-me.svg?v=6fbe682f" width="49%" alt="100 Real Experience Score: pudar.me, a portfolio with its own CMS and no server"></a>
 </details>
 
 <details>
@@ -48,6 +48,9 @@
 <summary><picture><img src="assets/section-opensource.svg?v=f92c7b95" width="96%" align="top" alt="Open source"></picture></summary>
 <br>
 <img src="assets/opensource.svg?v=9a031f0b" width="100%" alt="Open source contributions, live from GitHub.">
+<p>
+  <sub><b>Featured tools:</b> <a href="https://github.com/dusanpudar/wp-serbian-translit-seo">SerbTranslit SEO (WordPress)</a> · <a href="https://pudar.me/serbian-slug-translit/">serbian-slug-translit</a> · <a href="https://pudar.me/vanilla-command-palette/">vanilla-command-palette</a> · <a href="https://pudar.me/vanilla-toast/">vanilla-toast</a> · <a href="https://pudar.me/vanilla-modal/">vanilla-modal</a></sub>
+</p>
 </details>
 
 <details>
