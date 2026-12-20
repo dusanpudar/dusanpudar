@@ -41,7 +41,7 @@
 <a href="https://www.dafaleague.com/2026/celtic-predict-and-win/en/"><img src="assets/project-celtic.svg?v=03318d78" width="49%" alt="Dafabet Celtic FC Prediction Challenge: a weekly campaign in 17 languages, refactored to half the code per release"></a>
 <a href="https://www.dafaleague.com/dafamillion-cup-2026/en/"><img src="assets/project-worldcup.svg?v=84987ac6" width="49%" alt="Dafabet DafaMillion Cup 2026: a multi-language World Cup prediction game with a drag-and-drop bracket"></a>
 <a href="https://pudar.me/#projects"><img src="assets/project-seo.svg?v=e34ff4ce" width="49%" alt="Dafabet SEO and WordPress operations across several high-traffic sites"></a>
-<a href="https://pudar.me/#projects"><img src="assets/project-novcanik.svg?v=8225241b" width="49%" alt="Pudar Novčanik: a household finance and documents PWA built with Next.js, TypeScript and Supabase"></a>
+<a href="https://pudar.me/#projects"><img src="assets/project-novcanik.svg?v=8225241b" width="49%" alt="Pudar+: a household finance and documents PWA built with Next.js, TypeScript and Supabase"></a>
 </details>
 
 <details>
