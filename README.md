@@ -4,11 +4,11 @@
   <a href="https://pudar.me/"><img src="assets/brutal-link-portfolio.svg" width="24.4%" alt="Portfolio: pudar.me"></a>
   <a href="https://www.linkedin.com/in/dusanpudar/"><img src="assets/brutal-link-linkedin.svg" width="24.4%" alt="LinkedIn: /in/dusanpudar"></a>
   <a href="https://x.com/dusanpudar"><img src="assets/brutal-link-x.svg" width="24.4%" alt="X: @dusanpudar"></a>
-  <a href="mailto:contact@pudar.me"><img src="assets/brutal-link-email.svg" width="24.4%" alt="Email: contact@pudar.me"></a>
+  <a href="mailto:dusan@pudar.me"><img src="assets/brutal-link-email.svg" width="24.4%" alt="Email: dusan@pudar.me"></a>
 </p>
 
 <p>
-  <a href="https://pudar-wallet.vercel.app/"><img src="assets/brutal-work-pudar-plus.svg" width="49.4%" alt="Pudar+ — Personal Finance & Documents App"></a>
+  <img src="assets/brutal-work-pudar-plus.svg" width="49.4%" alt="Pudar+ — Private Personal Finance & Documents App">
   <a href="https://github.com/dusanpudar/wp-serbian-translit-seo"><img src="assets/brutal-work-serbtranslit.svg" width="49.4%" alt="SerbTranslit SEO — WordPress Plugin"></a>
 </p>
 
