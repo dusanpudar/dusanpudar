@@ -1,12 +1,14 @@
 <div align="center">
 
-# Dušan Pudar
+<a href="https://pudar.me/"><img src="assets/hero.svg" width="100%" alt="Dušan Pudar — Web / Frontend Developer: PHP, JavaScript, WordPress"></a>
 
-**Web / Frontend Developer · Belgrade, Serbia**
-
-Building fast, multilingual production web platforms and zero-dependency open-source tools in **PHP**, **JavaScript**, **TypeScript**, and **WordPress**.
-
-[Portfolio](https://pudar.me/) · [Blog](https://pudar.me/blog/) · [LinkedIn](https://www.linkedin.com/in/dusanpudar/) · [X](https://x.com/dusanpudar) · [contact@pudar.me](mailto:contact@pudar.me)
+<p>
+  <a href="https://pudar.me/"><img src="https://img.shields.io/badge/Portfolio-pudar.me-C5F467?style=for-the-badge&labelColor=17191C" alt="Portfolio"></a>
+  <a href="https://pudar.me/blog/"><img src="https://img.shields.io/badge/Blog-Case_Studies-F3F4F2?style=for-the-badge&labelColor=17191C" alt="Blog"></a>
+  <a href="https://www.linkedin.com/in/dusanpudar/"><img src="https://img.shields.io/badge/LinkedIn-dusanpudar-C5F467?style=for-the-badge&labelColor=17191C" alt="LinkedIn"></a>
+  <a href="https://x.com/dusanpudar"><img src="https://img.shields.io/badge/X-@dusanpudar-F3F4F2?style=for-the-badge&labelColor=17191C" alt="X"></a>
+  <a href="mailto:contact@pudar.me"><img src="https://img.shields.io/badge/Email-contact@pudar.me-C5F467?style=for-the-badge&labelColor=17191C" alt="Email"></a>
+</p>
 
 </div>
 
@@ -69,9 +71,16 @@ Building fast, multilingual production web platforms and zero-dependency open-so
 
 ### Tech Stack
 
-- **Languages & Core:** `PHP 8.1+` · `JavaScript (ES2022)` · `TypeScript` · `HTML5` · `CSS3`
-- **Frameworks & CMS:** `WordPress` · `ACF Pro` · `Next.js` · `Laravel / Filament`
-- **Infra & Workflow:** `GitHub Actions` · `GitLab CI/CD` · `Vercel` · `Supabase` · `PostgreSQL`
+![PHP](https://img.shields.io/badge/PHP_8.1+-17191C?style=flat-square&logo=php&logoColor=C5F467)
+![JavaScript](https://img.shields.io/badge/JavaScript-17191C?style=flat-square&logo=javascript&logoColor=C5F467)
+![TypeScript](https://img.shields.io/badge/TypeScript-17191C?style=flat-square&logo=typescript&logoColor=C5F467)
+![WordPress](https://img.shields.io/badge/WordPress-17191C?style=flat-square&logo=wordpress&logoColor=C5F467)
+![Next.js](https://img.shields.io/badge/Next.js-17191C?style=flat-square&logo=nextdotjs&logoColor=C5F467)
+![Laravel](https://img.shields.io/badge/Laravel-17191C?style=flat-square&logo=laravel&logoColor=C5F467)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17191C?style=flat-square&logo=postgresql&logoColor=C5F467)
+![Supabase](https://img.shields.io/badge/Supabase-17191C?style=flat-square&logo=supabase&logoColor=C5F467)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-17191C?style=flat-square&logo=githubactions&logoColor=C5F467)
+![Vercel](https://img.shields.io/badge/Vercel-17191C?style=flat-square&logo=vercel&logoColor=C5F467)
 
 ---
 
@@ -80,8 +89,6 @@ Building fast, multilingual production web platforms and zero-dependency open-so
 <img src="assets/signal.svg" width="100%" alt="GitHub profile metrics">
 <img src="assets/activity.svg" width="100%" alt="Contribution activity over the last year">
 
-<div align="center">
+<br>
 
-<sub>Built with care · <a href="https://pudar.me/">pudar.me</a></sub>
-
-</div>
+<a href="mailto:contact@pudar.me"><img src="assets/cta.svg" width="100%" alt="Let's build something fast — pudar.me"></a>
