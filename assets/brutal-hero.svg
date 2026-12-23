@@ -1,23 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 214" width="840" height="214" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 218" width="840" height="218" role="img">
   
-  <rect x="1" y="1" width="838" height="212" fill="#09090b" stroke="#f4f4f0" stroke-width="2" shape-rendering="crispEdges"/>
+  <rect x="1" y="1" width="838" height="216" fill="#17191c" stroke="#f3f4f2" stroke-width="2" shape-rendering="crispEdges"/>
   <!-- Top meta strip -->
-  <line x1="0" y1="36" x2="840" y2="36" stroke="#f4f4f0" stroke-width="2" shape-rendering="crispEdges"/>
-  <text x="16" y="23" fill="#d4d4d8" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11.5" letter-spacing="1.2">BELGRADE, RS · 44.81°N 20.46°E</text>
-  <line x1="560" y1="0" x2="560" y2="36" stroke="#f4f4f0" stroke-width="2" shape-rendering="crispEdges"/>
-  <text x="630" y="23" text-anchor="middle" fill="#d4d4d8" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11.5" letter-spacing="1.2">MASTER OF ECE</text>
-  <rect x="700" y="2" width="138" height="33" fill="#ff4d00"/>
-  <text x="769" y="23" text-anchor="middle" fill="#09090b" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11.5" font-weight="700" letter-spacing="1.2">AVAILABLE</text>
+  <line x1="0" y1="36" x2="840" y2="36" stroke="#f3f4f2" stroke-width="2" shape-rendering="crispEdges"/>
+  <text x="16" y="23" fill="#b8bab8" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11.5" letter-spacing="1.2">BELGRADE, SERBIA · 44.81°N 20.46°E</text>
+  <line x1="530" y1="0" x2="530" y2="36" stroke="#f3f4f2" stroke-width="2" shape-rendering="crispEdges"/>
+  <text x="605" y="23" text-anchor="middle" fill="#b8bab8" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11.5" letter-spacing="1.2">M.SC. ECE</text>
+  <rect x="680" y="2" width="158" height="33" fill="#c5f467"/>
+  <text x="759" y="23" text-anchor="middle" fill="#151a08" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11.5" font-weight="700" letter-spacing="1">OPEN TO NEW ROLES</text>
 
-  <!-- Giant Swiss Name -->
-  <text x="24" y="112" fill="#f4f4f0" font-family='"Helvetica Neue", Helvetica, Arial, sans-serif' font-size="56" font-weight="900" letter-spacing="-2.5">DUŠAN</text>
-  <text x="24" y="172" fill="#f4f4f0" font-family='"Helvetica Neue", Helvetica, Arial, sans-serif' font-size="56" font-weight="900" letter-spacing="-2.5">PUDAR<tspan fill="#ff4d00">.</tspan></text>
+  <!-- Bold Swiss Name -->
+  <text x="24" y="114" fill="#f3f4f2" font-family='"Bricolage Grotesque", "Instrument Sans", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="56" font-weight="900" letter-spacing="-2.5">DUŠAN</text>
+  <text x="24" y="174" fill="#f3f4f2" font-family='"Bricolage Grotesque", "Instrument Sans", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="56" font-weight="900" letter-spacing="-2.5">PUDAR<tspan fill="#c5f467">.</tspan></text>
 
-  <!-- Right Bio Column -->
-  <line x1="470" y1="62" x2="470" y2="188" stroke="#27272a" stroke-width="2" shape-rendering="crispEdges"/>
-  <text x="492" y="88" fill="#ffffff" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="12" font-weight="700" letter-spacing="1">WEB / FRONTEND DEVELOPER</text>
-  <text x="492" y="116" fill="#d4d4d8" font-family='"Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14">Multilingual production platforms,</text>
-  <text x="492" y="138" fill="#d4d4d8" font-family='"Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14">zero-dependency WordPress &amp; JS tools,</text>
-  <text x="492" y="160" fill="#d4d4d8" font-family='"Helvetica Neue", Helvetica, Arial, sans-serif' font-size="14">and 100/100 performance systems.</text>
+  <!-- Right Bio Column (from pudar.me) -->
+  <line x1="450" y1="60" x2="450" y2="192" stroke="#2e3237" stroke-width="2" shape-rendering="crispEdges"/>
+  <text x="472" y="84" fill="#c5f467" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="12" font-weight="700" letter-spacing="1">WEB / FRONTEND DEVELOPER</text>
+  <text x="472" y="112" fill="#f3f4f2" font-family='"Bricolage Grotesque", "Instrument Sans", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="13.5">Production-ready websites and multilingual</text>
+  <text x="472" y="133" fill="#f3f4f2" font-family='"Bricolage Grotesque", "Instrument Sans", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="13.5">platforms in PHP, JavaScript &amp; WordPress —</text>
+  <text x="472" y="154" fill="#f3f4f2" font-family='"Bricolage Grotesque", "Instrument Sans", "Helvetica Neue", Helvetica, Arial, sans-serif' font-size="13.5">always shipping clean, well-documented code.</text>
+  <text x="472" y="182" fill="#8e908f" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="11">PHP • JAVASCRIPT • WORDPRESS • CI/CD</text>
 
 </svg>
