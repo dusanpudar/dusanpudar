@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   generate:
@@ -23,11 +24,19 @@ jobs:
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#ff4d00
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ff4d00&color_dots=#161b22,#27272a,#52525b,#a1a1aa,#f4f4f0
 
-      - name: Commit updated snake SVGs
+      - name: Commit updated snake SVGs via PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add dist/
           git diff --staged --quiet && exit 0
+          git checkout -B chore/contribution-snake
           git commit -m "chore: update contribution snake"
-          git push
+          git push -f origin chore/contribution-snake
+          PR_URL=$(gh pr list --head chore/contribution-snake --state open --json url --jq '.[0].url')
+          if [ -z "$PR_URL" ]; then
+            PR_URL=$(gh pr create --base main --head chore/contribution-snake --title "chore: update contribution snake" --body "Automated daily contribution snake update.")
+          fi
+          gh pr merge "$PR_URL" --squash --delete-branch
