@@ -140,7 +140,7 @@ const works = [
   {
     file: "iso-work-serbtranslit.svg",
     idx: "02 · WORDPRESS.ORG",
-    title: "SerbTranslit SEO",
+    title: "CyrilLat SEO",
     l1: "Zero-dependency plugin (PHP 8.1+) for Serbian",
     l2: "Cyrillic ↔ Latin transliteration & clean",
     l3: "ASCII SEO slugs (đ → dj).",
@@ -197,7 +197,7 @@ const readme = `<a href="https://pudar.me/"><img src="assets/iso-hero.svg" width
 
 <p>
   <a href="https://pudar.me/#projects"><img src="assets/iso-work-pudar-plus.svg" width="49.4%" alt="Pudar+ — Featured PWA"></a>
-  <a href="https://github.com/dusanpudar/wp-serbian-translit-seo"><img src="assets/iso-work-serbtranslit.svg" width="49.4%" alt="SerbTranslit SEO — WordPress plugin"></a>
+  <a href="https://github.com/dusanpudar/wp-serbian-translit-seo"><img src="assets/iso-work-serbtranslit.svg" width="49.4%" alt="CyrilLat SEO — WordPress plugin"></a>
 </p>
 
 <a href="https://github.com/dusanpudar/serbian-slug-translit"><img src="assets/iso-os-1.svg" width="100%" alt="serbian-slug-translit"></a>
