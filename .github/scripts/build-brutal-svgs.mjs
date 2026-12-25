@@ -124,7 +124,7 @@ const works = [
     file: "brutal-work-serbtranslit.svg",
     idx: "[02] WORDPRESS PLUGIN · PHP 8.1+",
     badge: "↗",
-    title: "SERBTRANSLIT SEO",
+    title: "CYRILLAT SEO",
     l1: "Automatic ASCII SEO slug transliteration",
     l2: "(đ → dj), HTML-safe Cyrillic ↔ Latin switcher,",
     l3: "5-tab Settings dashboard & bulk tools.",
@@ -175,7 +175,7 @@ const readme = `<a href="https://pudar.me/"><img src="assets/brutal-hero.svg" wi
 
 <p>
   <img src="assets/brutal-work-pudar-plus.svg" width="49.4%" alt="Pudar+ — Private Personal Finance & Documents App">
-  <a href="https://github.com/dusanpudar/wp-serbian-translit-seo"><img src="assets/brutal-work-serbtranslit.svg" width="49.4%" alt="SerbTranslit SEO — WordPress Plugin"></a>
+  <a href="https://github.com/dusanpudar/wp-serbian-translit-seo"><img src="assets/brutal-work-serbtranslit.svg" width="49.4%" alt="CyrilLat SEO — WordPress Plugin"></a>
 </p>
 
 <a href="https://github.com/dusanpudar/serbian-slug-translit"><img src="assets/brutal-os-1.svg" width="100%" alt="serbian-slug-translit"></a>
