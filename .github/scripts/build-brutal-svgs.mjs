@@ -85,9 +85,9 @@ writeSvg("brutal-hero.svg", 840, 218, FONT_DISPLAY_CSS + FONT_BODY_CSS, `
     <!-- Right Bio Column -->
     <line x1="448" y1="62" x2="448" y2="192" stroke="${DIVIDER}" stroke-width="1.5"/>
     <text x="470" y="84" fill="${ACCENT}" font-family='${MONO}' font-size="12" font-weight="700" letter-spacing="0.8">WEB / FRONTEND DEVELOPER</text>
-    <text x="470" y="112" fill="${TEXT}" font-family='${SANS_BODY}' font-size="13.5">Production-ready websites and multilingual</text>
-    <text x="470" y="133" fill="${TEXT}" font-family='${SANS_BODY}' font-size="13.5">platforms in PHP, JavaScript &amp; WordPress —</text>
-    <text x="470" y="154" fill="${TEXT}" font-family='${SANS_BODY}' font-size="13.5">always shipping clean, well-documented code.</text>
+    <text x="470" y="112" fill="${TEXT}" font-family='${SANS_BODY}' font-size="13.5">Production-ready web platforms in PHP, JS,</text>
+    <text x="470" y="133" fill="${TEXT}" font-family='${SANS_BODY}' font-size="13.5">WordPress, TypeScript &amp; Next.js — shipping</text>
+    <text x="470" y="154" fill="${TEXT}" font-family='${SANS_BODY}' font-size="13.5">clean, tested code across 300+ live pages.</text>
     <text x="470" y="182" fill="${MUTED}" font-family='${MONO}' font-size="11">PHP • JAVASCRIPT • WORDPRESS • CI/CD</text>
   </g>
   <rect x="1" y="1" width="838" height="216" rx="14" fill="none" stroke="${TEXT}" stroke-width="1.75"/>
