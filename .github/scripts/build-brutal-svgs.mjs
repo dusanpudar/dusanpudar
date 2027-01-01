@@ -73,8 +73,8 @@ writeSvg("brutal-hero.svg", 840, 218, FONT_DISPLAY_CSS + FONT_BODY_CSS, `
     <rect x="1" y="1" width="838" height="38" fill="${BG_ALT}"/>
     <line x1="0" y1="39" x2="840" y2="39" stroke="${DIVIDER}" stroke-width="1.5"/>
     <text x="18" y="24" fill="${SECONDARY}" font-family='${MONO}' font-size="11.5" letter-spacing="1">BELGRADE, SERBIA</text>
-    <line x1="530" y1="0" x2="530" y2="39" stroke="${DIVIDER}" stroke-width="1.5"/>
-    <text x="605" y="24" text-anchor="middle" fill="${SECONDARY}" font-family='${MONO}' font-size="11.5" letter-spacing="1">M.SC. ECE</text>
+    <line x1="505" y1="0" x2="505" y2="39" stroke="${DIVIDER}" stroke-width="1.5"/>
+    <text x="592" y="24" text-anchor="middle" fill="${SECONDARY}" font-family='${MONO}' font-size="11.5" letter-spacing="1">3+ YRS · M.SC. ECE</text>
     <rect x="680" y="1" width="159" height="38" fill="${ACCENT}"/>
     <text x="759" y="24" text-anchor="middle" fill="${ACCENT_INK}" font-family='${MONO}' font-size="11.5" font-weight="700" letter-spacing="0.8">OPEN TO NEW ROLES</text>
 
@@ -113,7 +113,8 @@ const works = [
   {
     file: "brutal-work-pudar-plus.svg",
     idx: "[01] PERSONAL FINANCE & DOCUMENTS",
-    badge: "PRIVATE APP",
+    badge: "CASE STUDY ↗",
+    badgeColor: ACCENT,
     title: "PUDAR+",
     l1: "Private iOS-style household app: fiscal QR",
     l2: "receipts, Apple Pay & Gmail sync, PDF viewer,",
@@ -123,7 +124,8 @@ const works = [
   {
     file: "brutal-work-serbtranslit.svg",
     idx: "[02] WORDPRESS PLUGIN · PHP 8.1+",
-    badge: "↗",
+    badge: "WP.ORG ↗",
+    badgeColor: ACCENT,
     title: "CYRILLAT SEO",
     l1: "Automatic ASCII SEO slug transliteration",
     l2: "(đ → dj), HTML-safe Cyrillic ↔ Latin switcher,",
@@ -135,7 +137,7 @@ for (const w of works) {
   writeSvg(w.file, 414, 176, FONT_DISPLAY_CSS + FONT_BODY_CSS, `
     <rect x="1" y="1" width="412" height="174" rx="14" fill="${BG}" stroke="${DIVIDER}" stroke-width="1.5"/>
     <text x="18" y="28" fill="${ACCENT}" font-family='${MONO}' font-size="11" font-weight="700" letter-spacing="0.7">${esc(w.idx)}</text>
-    <text x="396" y="28" text-anchor="end" fill="${MUTED}" font-family='${MONO}' font-size="10.5" font-weight="700">${esc(w.badge)}</text>
+    <text x="396" y="28" text-anchor="end" fill="${w.badgeColor}" font-family='${MONO}' font-size="10.5" font-weight="700">${esc(w.badge)}</text>
     <text x="18" y="58" fill="${TEXT}" font-family='${SANS_DISPLAY}' font-size="22" font-weight="800" letter-spacing="-0.5">${esc(w.title)}</text>
     <text x="18" y="86" fill="${SECONDARY}" font-family='${SANS_BODY}' font-size="13">${esc(w.l1)}</text>
     <text x="18" y="105" fill="${SECONDARY}" font-family='${SANS_BODY}' font-size="13">${esc(w.l2)}</text>
@@ -148,9 +150,9 @@ for (const w of works) {
 // 4. OPEN SOURCE INDEX ROWS (840 x 40 each)
 const osRows = [
   ["brutal-os-1.svg", "A1", "serbian-slug-translit", "Bidirectional Cyrillic ↔ Latin & SEO slug npm library", "NPM ↗"],
-  ["brutal-os-2.svg", "A2", "vanilla-command-palette", "Zero-dep Ctrl+K / Cmd+K command palette with fuzzy search", "REPO ↗"],
-  ["brutal-os-3.svg", "A3", "vanilla-toast", "Zero-dep, accessible, CSP-safe toast notifications", "REPO ↗"],
-  ["brutal-os-4.svg", "A4", "vanilla-modal", "Zero-dep, accessible, CSP-safe modal & confirm dialog", "REPO ↗"],
+  ["brutal-os-2.svg", "A2", "vanilla-command-palette", "Zero-dep Ctrl+K / Cmd+K command palette with fuzzy search", "NPM ↗"],
+  ["brutal-os-3.svg", "A3", "vanilla-toast", "Zero-dep, accessible, CSP-safe toast notifications", "NPM ↗"],
+  ["brutal-os-4.svg", "A4", "vanilla-modal", "Zero-dep, accessible, CSP-safe modal & confirm dialog", "NPM ↗"],
 ];
 for (const [file, code, pkg, desc, cta] of osRows) {
   writeSvg(file, 840, 40, FONT_BODY_CSS, `
@@ -163,7 +165,7 @@ for (const [file, code, pkg, desc, cta] of osRows) {
   `);
 }
 
-// Write README.md (Pudar+ unlinked because private app; dusan@pudar.me)
+// Write README.md with live WP.org, Pudar+ case study, and npm package links
 const readme = `<a href="https://pudar.me/"><img src="assets/brutal-hero.svg" width="100%" alt="Dušan Pudar — Web / Frontend Developer, Belgrade, Serbia"></a>
 
 <p>
@@ -174,14 +176,23 @@ const readme = `<a href="https://pudar.me/"><img src="assets/brutal-hero.svg" wi
 </p>
 
 <p>
-  <img src="assets/brutal-work-pudar-plus.svg" width="49.4%" alt="Pudar+ — Private Personal Finance & Documents App">
-  <a href="https://github.com/dusanpudar/wp-serbian-translit-seo"><img src="assets/brutal-work-serbtranslit.svg" width="49.4%" alt="CyrilLat SEO — WordPress Plugin"></a>
+  <a href="https://pudar.me/blog/pudar-plus/"><img src="assets/brutal-work-pudar-plus.svg" width="49.4%" alt="Pudar+ — Personal Finance & Documents App Case Study"></a>
+  <a href="https://wordpress.org/plugins/cyrillat-seo/"><img src="assets/brutal-work-serbtranslit.svg" width="49.4%" alt="CyrilLat SEO — WordPress.org Plugin"></a>
 </p>
 
-<a href="https://github.com/dusanpudar/serbian-slug-translit"><img src="assets/brutal-os-1.svg" width="100%" alt="serbian-slug-translit"></a>
-<a href="https://github.com/dusanpudar/vanilla-command-palette"><img src="assets/brutal-os-2.svg" width="100%" alt="vanilla-command-palette"></a>
-<a href="https://github.com/dusanpudar/vanilla-toast"><img src="assets/brutal-os-3.svg" width="100%" alt="vanilla-toast"></a>
-<a href="https://github.com/dusanpudar/vanilla-modal"><img src="assets/brutal-os-4.svg" width="100%" alt="vanilla-modal"></a>
+<a href="https://www.npmjs.com/package/@dusanpudar/serbian-slug-translit"><img src="assets/brutal-os-1.svg" width="100%" alt="@dusanpudar/serbian-slug-translit on npm"></a>
+<a href="https://www.npmjs.com/package/@dusanpudar/vanilla-command-palette"><img src="assets/brutal-os-2.svg" width="100%" alt="@dusanpudar/vanilla-command-palette on npm"></a>
+<a href="https://www.npmjs.com/package/@dusanpudar/vanilla-toast"><img src="assets/brutal-os-3.svg" width="100%" alt="@dusanpudar/vanilla-toast on npm"></a>
+<a href="https://www.npmjs.com/package/@dusanpudar/vanilla-modal"><img src="assets/brutal-os-4.svg" width="100%" alt="@dusanpudar/vanilla-modal on npm"></a>
+
+<sub>
+  <strong>Demos &amp; Repos:</strong>
+  <a href="https://pudar.me/serbian-slug-translit/">serbian-slug-translit</a> (<a href="https://github.com/dusanpudar/serbian-slug-translit">GitHub</a>) ·
+  <a href="https://pudar.me/vanilla-command-palette/">vanilla-command-palette</a> (<a href="https://github.com/dusanpudar/vanilla-command-palette">GitHub</a>) ·
+  <a href="https://pudar.me/vanilla-toast/">vanilla-toast</a> (<a href="https://github.com/dusanpudar/vanilla-toast">GitHub</a>) ·
+  <a href="https://pudar.me/vanilla-modal/">vanilla-modal</a> (<a href="https://github.com/dusanpudar/vanilla-modal">GitHub</a>) ·
+  <a href="https://github.com/dusanpudar/wp-serbian-translit-seo">CyrilLat SEO</a> (<a href="https://pudar.me/blog/cyrillat-seo/">Case Study</a>)
+</sub>
 `;
 
 fs.writeFileSync(path.join(ROOT, "README.md"), readme, "utf8");
